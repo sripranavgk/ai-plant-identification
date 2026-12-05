@@ -1,0 +1,30 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Training data, run outputs, and local evaluation/report artifacts
+dataset*/
+data/**/images/
+runs/
+training_outputs/
+final_test_evaluation*/
+final_report*/
+_document_qa_source/
+
+# Non-selected training checkpoints and experiment outputs
+models/**/last*.pt
+models/**/final_model.pt
+models/**/metrics*.json
+models/**/training_*
+models/**/plots/
+models/**/predictions*.csv
+models/**/classification_report.csv
+models/**/confusion_matrix.csv

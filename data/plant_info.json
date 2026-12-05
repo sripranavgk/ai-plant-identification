@@ -1,0 +1,236 @@
+{
+  "Aloevera": {
+    "common_name": "Aloe Vera / Ghritkumari",
+    "scientific_name": "Aloe barbadensis miller",
+    "category": "medicinal",
+    "description": "A succulent plant species of the genus Aloe with thick, fleshy, serrated leaves containing clear mucilaginous gel. Widely cultivated across dry tropical regions for agricultural, cosmetic, and medicinal applications.",
+    "medicinal_use": "Traditionally applied topically in Ayurveda for soothing minor burns, sunburns, skin hydration, and accelerated wound healing. Used internally as a digestive tonic in purified traditional preparations.",
+    "toxicity_or_safety_note": "Topical use is generally safe. The yellow latex beneath the leaf skin (aloin) is a potent laxative and can cause severe abdominal cramping or toxicity if consumed improperly. Avoid high oral intake during pregnancy.",
+    "image_reference": "Mini_dataset/Aloevera"
+  },
+  "Amla": {
+    "common_name": "Indian Gooseberry / Amla",
+    "scientific_name": "Phyllanthus emblica",
+    "category": "medicinal",
+    "description": "A deciduous tree of the family Phyllanthaceae noted for its round, greenish-yellow, highly astringent and sour edible fruits. Celebrated in traditional Indian systems of medicine as a primary rasayana (rejuvenator).",
+    "medicinal_use": "Exceptionally rich in vitamin C and polyphenols. Traditionally utilized in Ayurvedic formulations (such as Chyawanprash and Triphala) to bolster immune resilience, digestion, and hair/scalp health.",
+    "toxicity_or_safety_note": "Generally recognized as safe as a culinary food and dietary supplement. May mildly lower blood sugar levels; individuals taking prescription diabetic medication should monitor blood glucose.",
+    "image_reference": "Mini_dataset/Amla"
+  },
+  "Amruta_Balli": {
+    "common_name": "Giloy / Guduchi / Heart-leaved Moonseed",
+    "scientific_name": "Tinospora cordifolia",
+    "category": "medicinal",
+    "description": "A large, deciduous climbing shrub with characteristic heart-shaped leaves, aerial roots, and succulent stems. Widely known as 'Amrita' (the root of immortality) in Sanskrit classical texts.",
+    "medicinal_use": "Renowned immunomodulatory and antipyretic herb in Ayurveda, traditionally prepared as a decoction (kadha) to manage chronic fevers, alleviate inflammation, and support liver function.",
+    "toxicity_or_safety_note": "Safe when consumed in standard traditional dosages. Caution advised for autoimmune patients due to immune-stimulating properties. Must not be confused with toxic climbing vines like Tinospora crispa without botanical confirmation.",
+    "image_reference": "Mini_dataset/Amruta_Balli"
+  },
+  "Ashoka": {
+    "common_name": "Ashoka Tree",
+    "scientific_name": "Saraca asoca",
+    "category": "medicinal",
+    "description": "A sacred rainforest tree native to the Indian subcontinent known for its lush pinnate foliage and fragrant orange-red flower clusters. Revered in traditional literature for therapeutic and cultural significance.",
+    "medicinal_use": "The bark and flowers are traditionally used in Ayurvedic preparations (such as Ashokarishta) as a uterine tonic and to help regulate menstrual discomfort and uterine bleeding.",
+    "toxicity_or_safety_note": "Medicinal use should be guided by qualified Ayurvedic practitioners. Not recommended during pregnancy without professional supervision. Frequently confused with or adulterated by Polyalthia longifolia (False Ashoka).",
+    "image_reference": "Mini_dataset/Ashoka"
+  },
+  "Ashwagandha": {
+    "common_name": "Ashwagandha / Indian Ginseng / Winter Cherry",
+    "scientific_name": "Withania somnifera",
+    "category": "medicinal",
+    "description": "A tender, perennial shrub in the Solanaceae (nightshade) family with elliptic leaves, small green bell-shaped flowers, and orange-red berries. The roots possess a distinct horsey scent ('ashwa').",
+    "medicinal_use": "One of the cornerstone adaptogens in Ayurvedic medicine, traditionally prescribed to alleviate stress, promote restful sleep, boost vitality, and support neuromuscular stamina.",
+    "toxicity_or_safety_note": "May interact with thyroid medications, sedatives, and immunosuppressants. High doses can cause gastrointestinal upset. Avoid use during pregnancy.",
+    "image_reference": "Mini_dataset/Ashwagandha"
+  },
+  "Astma_weed": {
+    "common_name": "Asthma Weed / Dudhi / Snakeweed",
+    "scientific_name": "Euphorbia hirta",
+    "category": "weed",
+    "description": "A pantropical hairy annual herb that grows readily in wasteland, roadsides, and garden borders. Produces small clustered flowers and secretes a milky white latex when stems are broken.",
+    "medicinal_use": "Traditional folk and Ayurvedic medicine uses dried whole-plant decoctions as a bronchorelaxant to soothe respiratory spasms, coughs, and bronchial irritation.",
+    "toxicity_or_safety_note": "The milky latex is an irritant that causes contact dermatitis and intense eye irritation. Ingestion of large quantities can cause nausea, vomiting, and gastrointestinal inflammation.",
+    "image_reference": "Mini_dataset/Astma_weed"
+  },
+  "Basale": {
+    "common_name": "Malabar Spinach / Basale Soppu",
+    "scientific_name": "Basella alba",
+    "category": "crop",
+    "description": "A fast-growing, soft-stemmed perennial climbing vine with thick, succulent, mucilaginous oval-to-heart-shaped leaves. Cultivated extensively as a nutritious leafy vegetable.",
+    "medicinal_use": "Valued as a cooling food in traditional diets. Rich in vitamin A, vitamin C, iron, and soluble dietary fiber; traditionally consumed to soothe digestive inflammation and promote bowel regularity.",
+    "toxicity_or_safety_note": "Non-toxic and widely consumed as a cooked culinary green. High in oxalates, so individuals prone to kidney stones should consume in moderation.",
+    "image_reference": "Mini_dataset/Basale"
+  },
+  "Betel": {
+    "common_name": "Betel Leaf / Paan",
+    "scientific_name": "Piper betle",
+    "category": "medicinal",
+    "description": "An evergreen perennial dioecious creeper belonging to the Piperaceae family, bearing glossy heart-shaped leaves with a pungent, aromatic scent and warm spicy taste.",
+    "medicinal_use": "Traditionally chewed post-meals across South Asia as a digestive stimulant, carminative, and breath freshener. Leaf poultices are applied traditionally to reduce local swelling and joint aches.",
+    "toxicity_or_safety_note": "Fresh plain betel leaves are generally safe. Health risks (including oral cancers) are strictly associated with the commercial habit of chewing with tobacco, slaked lime, and areca nut.",
+    "image_reference": "Mini_dataset/Betel"
+  },
+  "Brahmi": {
+    "common_name": "Brahmi / Water Hyssop",
+    "scientific_name": "Bacopa monnieri",
+    "category": "medicinal",
+    "description": "A creeping, perennial succulent herb with small oblong leaves and solitary white or pale blue flowers, typically flourishing in wet, marshy, or aquatic environments.",
+    "medicinal_use": "Celebrated 'Medhya Rasayana' (nootropic cognitive enhancer) in Ayurveda. Contains bacosides traditionally used to improve memory retention, clarity, and reduce anxiety.",
+    "toxicity_or_safety_note": "Generally safe in traditional culinary and herbal doses. May cause mild nausea, dry mouth, or increased bowel motility if consumed on an empty stomach. Ensure collection from unpolluted water bodies.",
+    "image_reference": "Mini_dataset/Brahmi"
+  },
+  "Bringaraja": {
+    "common_name": "Bhringraj / False Daisy",
+    "scientific_name": "Eclipta prostrata",
+    "category": "medicinal",
+    "description": "A small, branched annual or perennial herb with rough, lanceolate leaves and tiny white daisy-like flower heads. Commonly found in moist roadsides and field margins.",
+    "medicinal_use": "Known as the 'King of Hair' in Ayurveda (Keshya herb); traditionally infused in oils to promote hair growth and prevent premature greying. Also traditionally employed as a liver and hepatic supportive herb.",
+    "toxicity_or_safety_note": "Topical oil use is well tolerated. Internal use should be properly dosed under Ayurvedic guidance; excessive intake may cause mild chills or stomach upset.",
+    "image_reference": "Mini_dataset/Bringaraja"
+  },
+  "Coffee": {
+    "common_name": "Coffee Plant",
+    "scientific_name": "Coffea arabica / Coffea canephora",
+    "category": "crop",
+    "description": "An evergreen woody shrub or small tree with glossy dark green elliptic leaves and fragrant white jasmine-like blossoms followed by clusters of red berries ('cherries').",
+    "medicinal_use": "The roasted seeds yield caffeine, a well-documented central nervous system stimulant used to enhance alertness and cognitive focus. Traditional folk medicine also utilizes coffee leaves as an antioxidant infusion.",
+    "toxicity_or_safety_note": "Moderate dietary consumption is safe. Excessive caffeine intake can cause anxiety, insomnia, tachycardia, and gastrointestinal distress. Foliage is not for raw consumption.",
+    "image_reference": "Mini_dataset/Coffee"
+  },
+  "Curry_Leaf": {
+    "common_name": "Curry Leaf / Karivepaku / Meetha Neem",
+    "scientific_name": "Murraya koenigii",
+    "category": "medicinal",
+    "description": "A small, aromatic tropical tree in the Rutaceae (citrus) family producing pinnate leaves with characteristic distinct fragrance and small, shiny black single-seeded berries.",
+    "medicinal_use": "Indispensable culinary staple and traditional Ayurvedic therapeutic herb. Valued for digestive support, anti-dysenteric properties, anti-hyperglycemic research, and hair nourishment.",
+    "toxicity_or_safety_note": "The leaves are completely safe and wholesome for culinary consumption. The seeds inside the berries contain toxic alkaloids and must not be consumed.",
+    "image_reference": "Mini_dataset/Curry_Leaf"
+  },
+  "Ekka": {
+    "common_name": "Crown Flower / Giant Milkweed / Calotropis / Aak",
+    "scientific_name": "Calotropis gigantea",
+    "category": "weed",
+    "description": "A large, drought-hardy shrub with thick waxy leaves, pale violet or white crown-shaped flowers, and copious milky latex throughout all plant tissues. Common in wastelands and roadsides.",
+    "medicinal_use": "Traditionally processed by experienced Ayurvedic practitioners in purified micro-doses (Shodhana) for severe rheumatic pains, skin diseases, and asthma.",
+    "toxicity_or_safety_note": "WARNING: High toxicity. The plant contains potent cardiac glycosides (calotropin, calotoxin). The milky sap causes blistering contact dermatitis and irreversible corneal damage if it contacts the eyes. Highly dangerous if ingested.",
+    "image_reference": "Mini_dataset/Ekka"
+  },
+  "Ganike": {
+    "common_name": "Black Nightshade / Manathakkali / Ganike Soppu",
+    "scientific_name": "Solanum nigrum",
+    "category": "medicinal",
+    "description": "A short-lived herbaceous plant with ovate leaves, nodding white star-shaped flowers, and small globose berries that turn purplish-black when fully ripe.",
+    "medicinal_use": "Cooked leaves and ripe black berries are traditionally consumed in South Indian folk medicine and Ayurveda to heal mouth ulcers, reduce gastric acidity, and promote liver recovery.",
+    "toxicity_or_safety_note": "CAUTION: Unripe green berries and raw foliage contain toxic glycoalkaloids (solanine). Green berries must never be eaten. Leaves must be thoroughly cooked before culinary ingestion.",
+    "image_reference": "Mini_dataset/Ganike"
+  },
+  "Ginger": {
+    "common_name": "Ginger / Adrak / Shunti",
+    "scientific_name": "Zingiber officinale",
+    "category": "crop",
+    "description": "A herbaceous perennial flowering plant that produces annual pseudostems bearing narrow leaf blades and pungent, aromatic, knobby underground rhizomes.",
+    "medicinal_use": "Universally valued culinary spice and Ayurvedic 'universal medicine' (Mahaushadhi). Extensively used for relieving nausea, motion sickness, digestive gas, and respiratory congestion.",
+    "toxicity_or_safety_note": "Very safe for culinary and standard medicinal use. In excessively high amounts, it may aggravate heartburn or interact with anticoagulant medications.",
+    "image_reference": "Mini_dataset/Ginger"
+  },
+  "Hibiscus": {
+    "common_name": "China Rose / Hibiscus / Gudhal",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "category": "medicinal",
+    "description": "A bushy, evergreen shrub with glossy ovate leaves and large, conspicuous trumpet-shaped blossoms with prominent extended stamen columns, commonly vibrant red.",
+    "medicinal_use": "Flowers and leaves are widely used in traditional hair care oils and natural shampoos to condition the scalp. Flower teas are used traditionally as a cooling, mild diuretic and soothing remedy.",
+    "toxicity_or_safety_note": "Generally considered non-toxic. High doses of concentrated extracts should be avoided during pregnancy due to potential emmenagogue (uterine-stimulating) effects.",
+    "image_reference": "Mini_dataset/Hibiscus"
+  },
+  "Lantana": {
+    "common_name": "Wild Sage / Tickberry / Lantana",
+    "scientific_name": "Lantana camara",
+    "category": "weed",
+    "description": "A heavily branched, scrambling perennial woody shrub with ovate serrated rough leaves, pungent aroma, and compact flower heads containing multiple multicolored florets.",
+    "medicinal_use": "Has minor regional ethnomedicinal uses in poultices for wounds, but generally avoided in standardized herbal systems due to widespread toxicity.",
+    "toxicity_or_safety_note": "WARNING: Severe invasive weed and toxic plant. Foliage and unripe green berries contain triterpenoids (lantadene A and B) that cause liver damage, photosensitization, and potential mortality in livestock and pets.",
+    "image_reference": "Mini_dataset/Lantana"
+  },
+  "Mango": {
+    "common_name": "Mango Tree / Aam",
+    "scientific_name": "Mangifera indica",
+    "category": "crop",
+    "description": "A large evergreen canopy tree native to South Asia with long, leathery dark green leaves and clusters of prized, sweet, aromatic tropical stone fruits.",
+    "medicinal_use": "In Ayurveda, tender mango leaves are traditionally steeped into infusions for blood sugar management; the bark is used as an astringent for diarrhea; ripe fruit nourishes tissues.",
+    "toxicity_or_safety_note": "Fruit and boiled leaf infusions are safe. Tree sap and peel contain urushiol-like compounds that can trigger contact dermatitis in hypersensitive individuals.",
+    "image_reference": "Mini_dataset/Mango"
+  },
+  "Mint": {
+    "common_name": "Mint / Pudina",
+    "scientific_name": "Mentha",
+    "category": "medicinal",
+    "description": "An aromatic perennial herb with square stems, serrated opposite green leaves, and a characteristic refreshing cooling scent driven by high menthol content.",
+    "medicinal_use": "Widely used in traditional medicine and cuisine for settling indigestion, easing flatulence, relieving tension headaches, and clearing nasal and throat congestion.",
+    "toxicity_or_safety_note": "Safe as a culinary herb and tea. Concentrated pure essential oil of peppermint/mint must never be ingested directly or applied undiluted to infants' faces.",
+    "image_reference": "Mini_dataset/Mint"
+  },
+  "Palak(Spinach)": {
+    "common_name": "Spinach / Palak",
+    "scientific_name": "Spinacia oleracea",
+    "category": "crop",
+    "description": "An edible annual flowering plant cultivated globally for its tender, crisp, succulent, dark green rosette leaves that can be eaten raw or cooked.",
+    "medicinal_use": "Nutrient powerhouse rich in iron, folate, calcium, and carotenoids. Emphasized in dietary regimens for strengthening blood hemoglobin and supporting cellular health.",
+    "toxicity_or_safety_note": "Wholesome food. Contains soluble oxalates; individuals predisposed to calcium oxalate nephrolithiasis (kidney stones) should moderate intake and cook rather than consume raw in excess.",
+    "image_reference": "Mini_dataset/Palak(Spinach)"
+  },
+  "Pepper": {
+    "common_name": "Black Pepper / Kali Mirch / Maricha",
+    "scientific_name": "Piper nigrum",
+    "category": "crop",
+    "description": "A perennial woody climbing vine that clings to support trees via adventitious roots, producing spikes of small round drupes that are harvested and dried into black peppercorns.",
+    "medicinal_use": "Referred to as the 'King of Spices' and a primary component of Ayurveda's Trikatu formula. Piperine enhances digestion, stimulates bio-availability of other nutrients, and relieves sinus cold.",
+    "toxicity_or_safety_note": "Safe in normal culinary amounts. Excessive consumption can irritate gastric mucosa and cause heartburn. May affect hepatic absorption of certain prescription drugs.",
+    "image_reference": "Mini_dataset/Pepper"
+  },
+  "Tulasi": {
+    "common_name": "Holy Basil / Tulsi",
+    "scientific_name": "Ocimum tenuiflorum / Ocimum sanctum",
+    "category": "medicinal",
+    "description": "A sacred erect, much-branched subshrub with scented green or purple leaves, hairy stems, and small purple-tinged blossoms arranged in elongated racemes.",
+    "medicinal_use": "Revered as 'The Incomparable One' and premier adaptogen in Ayurveda. Consumed as tea to boost respiratory immunity, alleviate coughs and colds, relieve psychological stress, and balance vata/kapha.",
+    "toxicity_or_safety_note": "Extremely well tolerated in traditional food and tea use. May have mild anti-fertility and blood-thinning effects in very large concentrated extract doses.",
+    "image_reference": "Mini_dataset/Tulasi"
+  },
+  "Turmeric": {
+    "common_name": "Turmeric / Haldi / Haridra",
+    "scientific_name": "Curcuma longa",
+    "category": "crop",
+    "description": "A rhizomatous herbaceous perennial plant of the ginger family (Zingiberaceae) with large lanceolate leaves and intensely bright yellow-orange underground rhizomes.",
+    "medicinal_use": "Famous for its active compound curcumin. Extensively documented in Ayurveda as a premier anti-inflammatory, potent antimicrobial, wound-healing agent, and blood purifier.",
+    "toxicity_or_safety_note": "Exceptionally safe as a culinary spice. Therapeutic high-dose curcumin supplements may interact with anticoagulant drugs and gallstone conditions.",
+    "image_reference": "Mini_dataset/Turmeric"
+  },
+  "crop": {
+    "common_name": "General Agricultural Crop Specimen",
+    "scientific_name": "Plantae (Cultivar / Mixed Agricultural)",
+    "category": "crop",
+    "description": "Baseline category representing agricultural cultivated crop foliage and garden produce within the classification model.",
+    "medicinal_use": "Primarily cultivated for dietary sustenance, food production, and agricultural yield rather than focused therapeutic herbal pharmacology.",
+    "toxicity_or_safety_note": "Standard agricultural handling applies. Ensure proper washing to remove soil residues or potential agricultural sprays prior to handling or consumption.",
+    "image_reference": "Mini_dataset/crop"
+  },
+  "kamakasturi": {
+    "common_name": "Sweet Basil / Sabja / Kamakasturi",
+    "scientific_name": "Ocimum basilicum",
+    "category": "medicinal",
+    "description": "An aromatic annual herb with broad, bright green silken leaves and fragrant white-purple flowers. Cultivated for culinary leaves and gelatinous mucilaginous black seeds ('Sabja').",
+    "medicinal_use": "In Ayurveda and traditional Unani medicine, the seeds are soaked in water to create cooling summer beverages that soothe stomach acidity, relieve constipation, and reduce body heat.",
+    "toxicity_or_safety_note": "Safe for dietary and beverage use. When consuming dry seeds, always soak thoroughly in water first, as unsoaked seeds can swell and cause a choking hazard in dry form.",
+    "image_reference": "Mini_dataset/kamakasturi"
+  },
+  "weed": {
+    "common_name": "General Weed Specimen",
+    "scientific_name": "Plantae (Uncultivated / Wild Herbaceous)",
+    "category": "weed",
+    "description": "Baseline category representing wild, invasive, or non-crop opportunistic herbaceous vegetation growing in competition with garden crops.",
+    "medicinal_use": "Not specifically indicated for medicinal applications under generic classification without definitive single-species botanical verification.",
+    "toxicity_or_safety_note": "CAUTION: Wild uncultivated weeds can include contact dermatitis agents or toxic lookalikes. Do not consume, touch sap, or ingest any unidentified wild plant without expert botanical validation.",
+    "image_reference": "Mini_dataset/weed"
+  }
+}
