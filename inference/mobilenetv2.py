@@ -46,6 +46,8 @@ def load_model(model_path: str | Path, class_names: Sequence[str]) -> nn.Module:
         )
 
     expected_classes = list(class_names)
+    if len(expected_classes) != 26 or len(set(expected_classes)) != 26:
+        raise ValueError("MobileNetV2 requires the frozen 26-class mapping.")
     checkpoint = torch.load(model_path, map_location="cpu", weights_only=False)
 
     if checkpoint.get("class_names") != expected_classes:
@@ -79,13 +81,22 @@ def predict_image(
     top_k: int = 3,
 ) -> list[dict[str, float | str]]:
     """Return the highest scoring classes from a single-image prediction."""
+    if len(class_names) != 26 or len(set(class_names)) != 26:
+        raise ValueError("MobileNetV2 prediction requires 26 unique class names.")
+    if not 1 <= int(top_k) <= len(class_names):
+        raise ValueError("top_k must be between 1 and 26.")
+
     _, input_tensor = prepare_image(image)
 
     with torch.inference_mode():
         logits = model(input_tensor)
+        if logits.ndim != 2 or logits.shape != (1, len(class_names)):
+            raise ValueError(
+                "MobileNetV2 output does not match the single-image class mapping."
+            )
         scores = torch.softmax(logits, dim=1)[0].cpu().numpy()
 
-    top_indices = np.argsort(scores)[::-1][:top_k]
+    top_indices = np.argsort(scores)[::-1][: int(top_k)]
     return [
         {"class_name": class_names[int(index)], "score": float(scores[index])}
         for index in top_indices

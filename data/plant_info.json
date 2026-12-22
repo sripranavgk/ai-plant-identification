@@ -6,7 +6,25 @@
     "description": "A succulent plant species of the genus Aloe with thick, fleshy, serrated leaves containing clear mucilaginous gel. Widely cultivated across dry tropical regions for agricultural, cosmetic, and medicinal applications.",
     "medicinal_use": "Traditionally applied topically in Ayurveda for soothing minor burns, sunburns, skin hydration, and accelerated wound healing. Used internally as a digestive tonic in purified traditional preparations.",
     "toxicity_or_safety_note": "Topical use is generally safe. The yellow latex beneath the leaf skin (aloin) is a potent laxative and can cause severe abdominal cramping or toxicity if consumed improperly. Avoid high oral intake during pregnancy.",
-    "image_reference": "Mini_dataset/Aloevera"
+    "image_reference": "Mini_dataset/Aloevera",
+    "translations": {
+      "en": {
+        "common_name": "Aloe Vera / Ghritkumari",
+        "scientific_name": "Aloe barbadensis miller",
+        "category": "medicinal",
+        "description": "A succulent plant species of the genus Aloe with thick, fleshy, serrated leaves containing clear mucilaginous gel. Widely cultivated across dry tropical regions for agricultural, cosmetic, and medicinal applications.",
+        "medicinal_use": "Traditionally applied topically in Ayurveda for soothing minor burns, sunburns, skin hydration, and accelerated wound healing. Used internally as a digestive tonic in purified traditional preparations.",
+        "toxicity_or_safety_note": "Topical use is generally safe. The yellow latex beneath the leaf skin (aloin) is a potent laxative and can cause severe abdominal cramping or toxicity if consumed improperly. Avoid high oral intake during pregnancy."
+      },
+      "kn": {
+        "common_name": "ಅಲೋವೆರಾ / ಘೃತಕುಮಾರಿ",
+        "scientific_name": "Aloe barbadensis miller",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "Aloe ಕುಲಕ್ಕೆ ಸೇರಿದ ರಸಪೂರ್ಣ ಸಸ್ಯ. ದಪ್ಪ, ತಿರುಳುಳ್ಳ, ದಂತುರ ಅಂಚಿನ ಎಲೆಗಳೊಳಗೆ ಪಾರದರ್ಶಕ ಲೋಳೆಯಂತಿರುವ ಜೆಲ್ ಇರುತ್ತದೆ. ಒಣ ಉಷ್ಣವಲಯ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕೃಷಿ, ಸೌಂದರ್ಯ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ಔಷಧೀಯ ಬಳಕೆಗಳಿಗಾಗಿ ವ್ಯಾಪಕವಾಗಿ ಬೆಳೆಸಲಾಗುತ್ತದೆ.",
+        "medicinal_use": "ಪಾರಂಪರಿಕ ಬಳಕೆ: ಆಯುರ್ವೇದದಲ್ಲಿ ಸಣ್ಣ ಸುಟ್ಟ ಗಾಯಗಳು ಮತ್ತು ಬಿಸಿಲಿನಿಂದ ಉಂಟಾದ ಚರ್ಮದ ತೊಂದರೆಗಳಿಗೆ ತಂಪು ನೀಡಲು, ಚರ್ಮದ ತೇವಾಂಶಕ್ಕಾಗಿ ಮತ್ತು ಗಾಯದ ಆರೈಕೆಗೆ ಹೊರಗೆ ಹಚ್ಚಲಾಗುತ್ತದೆ. ಶುದ್ಧೀಕರಿಸಿದ ಪಾರಂಪರಿಕ ತಯಾರಿಕೆಗಳಲ್ಲಿ ಜೀರ್ಣಕ್ರಿಯೆಗೆ ಒಳಗೆ ಬಳಸುವ ಉಲ್ಲೇಖವೂ ಇದೆ. ಇವು ಬಳಕೆಯ ಪರಂಪರೆಯ ವಿವರಣೆಗಳು; ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯೆಂದು ಅರ್ಥೈಸಬಾರದು.",
+        "toxicity_or_safety_note": "ಹೊರಗೆ ಹಚ್ಚುವ ಬಳಕೆ ಸಾಮಾನ್ಯವಾಗಿ ಸುರಕ್ಷಿತವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಎಲೆಯ ಚರ್ಮದ ಕೆಳಗಿನ ಹಳದಿ ಲ್ಯಾಟೆಕ್ಸ್‌ನಲ್ಲಿ (aloin) ಬಲವಾದ ವಿರೇಚಕ ಅಂಶವಿದ್ದು, ತಪ್ಪಾಗಿ ಸೇವಿಸಿದರೆ ತೀವ್ರ ಹೊಟ್ಟೆ ಸೆಳೆತ ಅಥವಾ ವಿಷಕಾರಿ ಪರಿಣಾಮ ಉಂಟಾಗಬಹುದು. ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಹೆಚ್ಚು ಪ್ರಮಾಣದಲ್ಲಿ ಬಾಯಿಯಿಂದ ಸೇವಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ."
+      }
+    }
   },
   "Amla": {
     "common_name": "Indian Gooseberry / Amla",
@@ -15,7 +33,25 @@
     "description": "A deciduous tree of the family Phyllanthaceae noted for its round, greenish-yellow, highly astringent and sour edible fruits. Celebrated in traditional Indian systems of medicine as a primary rasayana (rejuvenator).",
     "medicinal_use": "Exceptionally rich in vitamin C and polyphenols. Traditionally utilized in Ayurvedic formulations (such as Chyawanprash and Triphala) to bolster immune resilience, digestion, and hair/scalp health.",
     "toxicity_or_safety_note": "Generally recognized as safe as a culinary food and dietary supplement. May mildly lower blood sugar levels; individuals taking prescription diabetic medication should monitor blood glucose.",
-    "image_reference": "Mini_dataset/Amla"
+    "image_reference": "Mini_dataset/Amla",
+    "translations": {
+      "en": {
+        "common_name": "Indian Gooseberry / Amla",
+        "scientific_name": "Phyllanthus emblica",
+        "category": "medicinal",
+        "description": "A deciduous tree of the family Phyllanthaceae noted for its round, greenish-yellow, highly astringent and sour edible fruits. Celebrated in traditional Indian systems of medicine as a primary rasayana (rejuvenator).",
+        "medicinal_use": "Exceptionally rich in vitamin C and polyphenols. Traditionally utilized in Ayurvedic formulations (such as Chyawanprash and Triphala) to bolster immune resilience, digestion, and hair/scalp health.",
+        "toxicity_or_safety_note": "Generally recognized as safe as a culinary food and dietary supplement. May mildly lower blood sugar levels; individuals taking prescription diabetic medication should monitor blood glucose."
+      },
+      "kn": {
+        "common_name": "ನೆಲ್ಲಿಕಾಯಿ / ಆಮ್ಲಾ",
+        "scientific_name": "Phyllanthus emblica",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "Phyllanthaceae ಕುಟುಂಬದ ಎಲೆ ಉದುರುವ ಮರ. ಹಸಿರು-ಹಳದಿ ಬಣ್ಣದ, ಗೋಳಾಕಾರದ, ತೀವ್ರ ಕಷಾಯ ಮತ್ತು ಹುಳಿ ರುಚಿಯ ತಿನ್ನಬಹುದಾದ ಹಣ್ಣುಗಳಿಗೆ ಪ್ರಸಿದ್ಧ. ಭಾರತೀಯ ಪಾರಂಪರಿಕ ವೈದ್ಯ ಪದ್ಧತಿಗಳಲ್ಲಿ ರಸಾಯನ (ಪುನರುಜ್ಜೀವನಕಾರಿ) ಪದಾರ್ಥವಾಗಿ ಮಹತ್ವ ಪಡೆದಿದೆ.",
+        "medicinal_use": "ವಿಟಮಿನ್ C ಮತ್ತು ಪಾಲಿಫಿನಾಲ್‌ಗಳು ಸಮೃದ್ಧವಾಗಿವೆ. ಚ್ಯವನಪ್ರಾಶ ಮತ್ತು ತ್ರಿಫಲೆಯಂತಹ ಆಯುರ್ವೇದ ಪಾರಂಪರಿಕ ಸಂಯೋಜನೆಗಳಲ್ಲಿ ರೋಗನಿರೋಧಕ ಸಾಮರ್ಥ್ಯ, ಜೀರ್ಣಕ್ರಿಯೆ ಮತ್ತು ಕೂದಲು/ತಲೆಚರ್ಮದ ಆರೈಕೆಗೆ ಬಳಸಲಾಗಿದೆ. ಈ ಪಾರಂಪರಿಕ ಬಳಕೆಗಳು ಚಿಕಿತ್ಸಾ ಪರಿಣಾಮಕಾರಿತ್ವದ ಖಾತರಿಯಲ್ಲ.",
+        "toxicity_or_safety_note": "ಆಹಾರವಾಗಿ ಮತ್ತು ಪೂರಕವಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ಸುರಕ್ಷಿತವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಬಹುದು; ಮಧುಮೇಹದ ಔಷಧಿ ಸೇವಿಸುವವರು ರಕ್ತದ ಸಕ್ಕರೆಯನ್ನು ಗಮನಿಸಬೇಕು."
+      }
+    }
   },
   "Amruta_Balli": {
     "common_name": "Giloy / Guduchi / Heart-leaved Moonseed",
@@ -24,7 +60,25 @@
     "description": "A large, deciduous climbing shrub with characteristic heart-shaped leaves, aerial roots, and succulent stems. Widely known as 'Amrita' (the root of immortality) in Sanskrit classical texts.",
     "medicinal_use": "Renowned immunomodulatory and antipyretic herb in Ayurveda, traditionally prepared as a decoction (kadha) to manage chronic fevers, alleviate inflammation, and support liver function.",
     "toxicity_or_safety_note": "Safe when consumed in standard traditional dosages. Caution advised for autoimmune patients due to immune-stimulating properties. Must not be confused with toxic climbing vines like Tinospora crispa without botanical confirmation.",
-    "image_reference": "Mini_dataset/Amruta_Balli"
+    "image_reference": "Mini_dataset/Amruta_Balli",
+    "translations": {
+      "en": {
+        "common_name": "Giloy / Guduchi / Heart-leaved Moonseed",
+        "scientific_name": "Tinospora cordifolia",
+        "category": "medicinal",
+        "description": "A large, deciduous climbing shrub with characteristic heart-shaped leaves, aerial roots, and succulent stems. Widely known as 'Amrita' (the root of immortality) in Sanskrit classical texts.",
+        "medicinal_use": "Renowned immunomodulatory and antipyretic herb in Ayurveda, traditionally prepared as a decoction (kadha) to manage chronic fevers, alleviate inflammation, and support liver function.",
+        "toxicity_or_safety_note": "Safe when consumed in standard traditional dosages. Caution advised for autoimmune patients due to immune-stimulating properties. Must not be confused with toxic climbing vines like Tinospora crispa without botanical confirmation."
+      },
+      "kn": {
+        "common_name": "ಗಿಲೋಯ್ / ಗುಡುಚಿ / ಹೃದಯಾಕಾರದ ಎಲೆಗಳ ಚಂದ್ರಬಳ್ಳಿ",
+        "scientific_name": "Tinospora cordifolia",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ದೊಡ್ಡ, ಎಲೆ ಉದುರುವ ಹತ್ತಿಬೆಳೆಯುವ ಪೊದೆಸಸ್ಯ. ಹೃದಯಾಕಾರದ ಎಲೆಗಳು, ಗಾಳಿಯಲ್ಲಿ ಬೆಳೆಯುವ ಬೇರುಗಳು ಮತ್ತು ರಸಪೂರ್ಣ ಕಾಂಡಗಳು ಇದರ ಲಕ್ಷಣಗಳು. ಸಂಸ್ಕೃತ ಶಾಸ್ತ್ರೀಯ ಗ್ರಂಥಗಳಲ್ಲಿ ಇದನ್ನು ‘ಅಮೃತ’ (ಅಮರತ್ವದ ಮೂಲ) ಎಂದು ಕರೆಯಲಾಗಿದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದದಲ್ಲಿ ರೋಗನಿರೋಧಕ ಕ್ರಿಯೆ ಮತ್ತು ಜ್ವರ ಇಳಿಸುವ ಬಳಕೆಗೆ ಹೆಸರುವಾಸಿಯಾದ ಸಸ್ಯವೆಂದು ವರ್ಣಿಸಲಾಗಿದೆ. ದೀರ್ಘಕಾಲದ ಜ್ವರ, ಉರಿಯೂತ ಮತ್ತು ಯಕೃತ್ತಿನ ಕಾರ್ಯಕ್ಕೆ ಬೆಂಬಲ ನೀಡಲು ಕಷಾಯವಾಗಿ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಲಾಗಿದೆ. ಇದು ಪಾರಂಪರಿಕ ಬಳಕೆಯ ವಿವರಣೆ; ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆ ಅಲ್ಲ.",
+        "toxicity_or_safety_note": "ಪಾರಂಪರಿಕ ಪ್ರಮಾಣಗಳಲ್ಲಿ ಸುರಕ್ಷಿತವೆಂದು ಈ ದಾಖಲೆಯಲ್ಲಿ ಹೇಳಲಾಗಿದೆ; ಆದರೂ ಸ್ವಯಂ ಸೇವನೆಗೆ ಇದನ್ನು ಪ್ರಮಾಣ ಸೂಚನೆಯಾಗಿ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ. ಸ್ವಯಂಪ್ರತಿರೋಧಕ ಕಾಯಿಲೆ ಇರುವವರು ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವ ಸಾಧ್ಯತೆಯಿಂದ ಎಚ್ಚರಿಕೆ ವಹಿಸಬೇಕು. ಸಸ್ಯಶಾಸ್ತ್ರೀಯ ಗುರುತು ಇಲ್ಲದೆ ಇದನ್ನು ವಿಷಕಾರಿ ಹತ್ತಿಬಳ್ಳಿಗಳಾದ Tinospora crispa ಜೊತೆ ಗೊಂದಲಪಡಿಸಬೇಡಿ."
+      }
+    }
   },
   "Ashoka": {
     "common_name": "Ashoka Tree",
@@ -33,7 +87,25 @@
     "description": "A sacred rainforest tree native to the Indian subcontinent known for its lush pinnate foliage and fragrant orange-red flower clusters. Revered in traditional literature for therapeutic and cultural significance.",
     "medicinal_use": "The bark and flowers are traditionally used in Ayurvedic preparations (such as Ashokarishta) as a uterine tonic and to help regulate menstrual discomfort and uterine bleeding.",
     "toxicity_or_safety_note": "Medicinal use should be guided by qualified Ayurvedic practitioners. Not recommended during pregnancy without professional supervision. Frequently confused with or adulterated by Polyalthia longifolia (False Ashoka).",
-    "image_reference": "Mini_dataset/Ashoka"
+    "image_reference": "Mini_dataset/Ashoka",
+    "translations": {
+      "en": {
+        "common_name": "Ashoka Tree",
+        "scientific_name": "Saraca asoca",
+        "category": "medicinal",
+        "description": "A sacred rainforest tree native to the Indian subcontinent known for its lush pinnate foliage and fragrant orange-red flower clusters. Revered in traditional literature for therapeutic and cultural significance.",
+        "medicinal_use": "The bark and flowers are traditionally used in Ayurvedic preparations (such as Ashokarishta) as a uterine tonic and to help regulate menstrual discomfort and uterine bleeding.",
+        "toxicity_or_safety_note": "Medicinal use should be guided by qualified Ayurvedic practitioners. Not recommended during pregnancy without professional supervision. Frequently confused with or adulterated by Polyalthia longifolia (False Ashoka)."
+      },
+      "kn": {
+        "common_name": "ಅಶೋಕ ಮರ",
+        "scientific_name": "Saraca asoca",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಭಾರತ ಉಪಖಂಡದ ಮೂಲದ ಪವಿತ್ರ ಮಳೆಕಾಡಿನ ಮರ. ದಟ್ಟ, ಗರಿಯಾಕಾರದ ಎಲೆಗಳು ಮತ್ತು ಸುಗಂಧದ ಕಿತ್ತಳೆ-ಕೆಂಪು ಹೂಗುಚ್ಛಗಳು ಇದರ ಲಕ್ಷಣಗಳು. ಪಾರಂಪರಿಕ ಸಾಹಿತ್ಯದಲ್ಲಿ ಚಿಕಿತ್ಸಾ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಮಹತ್ವದಿಂದ ಗೌರವಿಸಲಾಗಿದೆ.",
+        "medicinal_use": "ಅಶೋಕಾರಿಷ್ಟದಂತಹ ಆಯುರ್ವೇದ ತಯಾರಿಕೆಗಳಲ್ಲಿ ತೊಗಟೆ ಮತ್ತು ಹೂಗಳನ್ನು ಗರ್ಭಾಶಯದ ಟಾನಿಕ್ ಎಂದು ಹಾಗೂ ಮಾಸಿಕದ ಅಸ್ವಸ್ಥತೆ ಮತ್ತು ಗರ್ಭಾಶಯದ ರಕ್ತಸ್ರಾವವನ್ನು ನಿಯಂತ್ರಿಸಲು ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಲಾಗಿದೆ. ಇದನ್ನು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯೆಂದು ಅರ್ಥೈಸಬಾರದು.",
+        "toxicity_or_safety_note": "ಔಷಧೀಯ ಬಳಕೆ ಅರ್ಹ ಆಯುರ್ವೇದ ವೈದ್ಯರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿರಬೇಕು. ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ವೃತ್ತಿಪರ ಮೇಲ್ವಿಚಾರಣೆ ಇಲ್ಲದೆ ಬಳಸಬೇಡಿ. Polyalthia longifolia (ತಪ್ಪು ಅಶೋಕ) ಜೊತೆ ಗೊಂದಲವಾಗಬಹುದು ಅಥವಾ ಅದರಿಂದ ಕಲಬೆರಕೆ ಆಗಬಹುದು."
+      }
+    }
   },
   "Ashwagandha": {
     "common_name": "Ashwagandha / Indian Ginseng / Winter Cherry",
@@ -42,7 +114,25 @@
     "description": "A tender, perennial shrub in the Solanaceae (nightshade) family with elliptic leaves, small green bell-shaped flowers, and orange-red berries. The roots possess a distinct horsey scent ('ashwa').",
     "medicinal_use": "One of the cornerstone adaptogens in Ayurvedic medicine, traditionally prescribed to alleviate stress, promote restful sleep, boost vitality, and support neuromuscular stamina.",
     "toxicity_or_safety_note": "May interact with thyroid medications, sedatives, and immunosuppressants. High doses can cause gastrointestinal upset. Avoid use during pregnancy.",
-    "image_reference": "Mini_dataset/Ashwagandha"
+    "image_reference": "Mini_dataset/Ashwagandha",
+    "translations": {
+      "en": {
+        "common_name": "Ashwagandha / Indian Ginseng / Winter Cherry",
+        "scientific_name": "Withania somnifera",
+        "category": "medicinal",
+        "description": "A tender, perennial shrub in the Solanaceae (nightshade) family with elliptic leaves, small green bell-shaped flowers, and orange-red berries. The roots possess a distinct horsey scent ('ashwa').",
+        "medicinal_use": "One of the cornerstone adaptogens in Ayurvedic medicine, traditionally prescribed to alleviate stress, promote restful sleep, boost vitality, and support neuromuscular stamina.",
+        "toxicity_or_safety_note": "May interact with thyroid medications, sedatives, and immunosuppressants. High doses can cause gastrointestinal upset. Avoid use during pregnancy."
+      },
+      "kn": {
+        "common_name": "ಅಶ್ವಗಂಧ / ಭಾರತೀಯ ಜಿನ್ಸೆಂಗ್ / ಚಳಿಗಾಲದ ಚೆರ್ರಿ",
+        "scientific_name": "Withania somnifera",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "Solanaceae (ನೈಟ್‌ಶೇಡ್) ಕುಟುಂಬದ ಮೃದು ಸ್ವಭಾವದ ಬಹುವಾರ್ಷಿಕ ಪೊದೆಸಸ್ಯ. ದೀರ್ಘವೃತ್ತಾಕಾರದ ಎಲೆಗಳು, ಸಣ್ಣ ಹಸಿರು ಗಂಟೆಯಾಕಾರದ ಹೂಗಳು ಮತ್ತು ಕಿತ್ತಳೆ-ಕೆಂಪು ಹಣ್ಣುಗಳಿವೆ. ಬೇರುಗಳಿಗೆ ವಿಶಿಷ್ಟವಾದ ಕುದುರೆಯ ವಾಸನೆ (‘ಅಶ್ವ’) ಇರುತ್ತದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದದಲ್ಲಿ ಪ್ರಮುಖ ಅಡಾಪ್ಟೋಜನ್ ಎಂದು ಪರಿಗಣಿಸಿ ಒತ್ತಡ ಕಡಿಮೆ ಮಾಡಲು, ನಿದ್ರೆಗೆ, ಚೈತನ್ಯಕ್ಕೆ ಮತ್ತು ನರ-ಸ್ನಾಯು ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಪಾರಂಪರಿಕವಾಗಿ ಸೂಚಿಸಲಾಗಿದೆ. ಇವು ಪಾರಂಪರಿಕ ಬಳಕೆಯ ಉಲ್ಲೇಖಗಳು; ವೈದ್ಯಕೀಯ ಪರಿಣಾಮ ಖಚಿತವೆಂದು ಹೇಳುವುದಿಲ್ಲ.",
+        "toxicity_or_safety_note": "ಥೈರಾಯ್ಡ್ ಔಷಧಿಗಳು, ನಿದ್ರಾಜನಕಗಳು ಮತ್ತು ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯನ್ನು ಕುಗ್ಗಿಸುವ ಔಷಧಿಗಳೊಂದಿಗೆ ಪರಸ್ಪರ ಕ್ರಿಯೆ ಉಂಟಾಗಬಹುದು. ಹೆಚ್ಚು ಪ್ರಮಾಣ ಹೊಟ್ಟೆ-ಕರುಳಿನ ತೊಂದರೆ ಉಂಟುಮಾಡಬಹುದು. ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಬಳಸಬೇಡಿ."
+      }
+    }
   },
   "Astma_weed": {
     "common_name": "Asthma Weed / Dudhi / Snakeweed",
@@ -51,7 +141,25 @@
     "description": "A pantropical hairy annual herb that grows readily in wasteland, roadsides, and garden borders. Produces small clustered flowers and secretes a milky white latex when stems are broken.",
     "medicinal_use": "Traditional folk and Ayurvedic medicine uses dried whole-plant decoctions as a bronchorelaxant to soothe respiratory spasms, coughs, and bronchial irritation.",
     "toxicity_or_safety_note": "The milky latex is an irritant that causes contact dermatitis and intense eye irritation. Ingestion of large quantities can cause nausea, vomiting, and gastrointestinal inflammation.",
-    "image_reference": "Mini_dataset/Astma_weed"
+    "image_reference": "Mini_dataset/Astma_weed",
+    "translations": {
+      "en": {
+        "common_name": "Asthma Weed / Dudhi / Snakeweed",
+        "scientific_name": "Euphorbia hirta",
+        "category": "weed",
+        "description": "A pantropical hairy annual herb that grows readily in wasteland, roadsides, and garden borders. Produces small clustered flowers and secretes a milky white latex when stems are broken.",
+        "medicinal_use": "Traditional folk and Ayurvedic medicine uses dried whole-plant decoctions as a bronchorelaxant to soothe respiratory spasms, coughs, and bronchial irritation.",
+        "toxicity_or_safety_note": "The milky latex is an irritant that causes contact dermatitis and intense eye irritation. Ingestion of large quantities can cause nausea, vomiting, and gastrointestinal inflammation."
+      },
+      "kn": {
+        "common_name": "ಆಸ್ತಮಾ ಕಳೆ / ದುಧಿ / ಸ್ನೇಕ್‌ವೀಡ್",
+        "scientific_name": "Euphorbia hirta",
+        "category": "ಕಳೆ ಸಸ್ಯ",
+        "description": "ಉಷ್ಣವಲಯದ ಅನೇಕ ಪ್ರದೇಶಗಳಲ್ಲಿ ಕಾಣುವ, ರೋಮಯುಕ್ತ ವಾರ್ಷಿಕ ಮೂಲಿಕೆ. ಬಂಜರು ಜಾಗ, ರಸ್ತೆಬದಿ ಮತ್ತು ತೋಟದ ಅಂಚುಗಳಲ್ಲಿ ಸುಲಭವಾಗಿ ಬೆಳೆಯುತ್ತದೆ. ಸಣ್ಣ ಗುಚ್ಛದ ಹೂಗಳನ್ನು ಕೊಡುತ್ತದೆ; ಕಾಂಡ ಮುರಿದಾಗ ಹಾಲಿನಂತ ಬಿಳಿ ಲ್ಯಾಟೆಕ್ಸ್ ಹೊರಬರುತ್ತದೆ.",
+        "medicinal_use": "ಜನಪದ ಮತ್ತು ಆಯುರ್ವೇದ ಪಾರಂಪರಿಕ ಬಳಕೆಯಲ್ಲಿ ಒಣಗಿಸಿದ ಸಂಪೂರ್ಣ ಸಸ್ಯದ ಕಷಾಯವನ್ನು ಉಸಿರಾಟದ ಸೆಳೆತ, ಕೆಮ್ಮು ಮತ್ತು ಶ್ವಾಸನಾಳದ ಕಿರಿಕಿರಿಗೆ ಬಳಸಿರುವ ಉಲ್ಲೇಖವಿದೆ. ಇದು ಪಾರಂಪರಿಕ ಬಳಕೆಯ ಮಾಹಿತಿ ಮಾತ್ರ; ಪರಿಣಾಮಕಾರಿತ್ವ ಸಾಬೀತಾಗಿದೆ ಎಂದಲ್ಲ.",
+        "toxicity_or_safety_note": "ಹಾಲಿನಂತ ಲ್ಯಾಟೆಕ್ಸ್ ಚರ್ಮಕ್ಕೆ ತಾಗಿದರೆ ಕಿರಿಕಿರಿ ಮತ್ತು ಸಂಪರ್ಕ ಚರ್ಮದ ಉರಿಯೂತ ಉಂಟುಮಾಡಬಹುದು; ಕಣ್ಣಿಗೆ ತೀವ್ರ ಕಿರಿಕಿರಿ ಉಂಟಾಗಬಹುದು. ಹೆಚ್ಚು ಪ್ರಮಾಣದಲ್ಲಿ ಸೇವಿಸಿದರೆ ವಾಕರಿಕೆ, ವಾಂತಿ ಮತ್ತು ಜಠರ-ಕರುಳಿನ ಉರಿಯೂತ ಉಂಟಾಗಬಹುದು."
+      }
+    }
   },
   "Basale": {
     "common_name": "Malabar Spinach / Basale Soppu",
@@ -60,7 +168,25 @@
     "description": "A fast-growing, soft-stemmed perennial climbing vine with thick, succulent, mucilaginous oval-to-heart-shaped leaves. Cultivated extensively as a nutritious leafy vegetable.",
     "medicinal_use": "Valued as a cooling food in traditional diets. Rich in vitamin A, vitamin C, iron, and soluble dietary fiber; traditionally consumed to soothe digestive inflammation and promote bowel regularity.",
     "toxicity_or_safety_note": "Non-toxic and widely consumed as a cooked culinary green. High in oxalates, so individuals prone to kidney stones should consume in moderation.",
-    "image_reference": "Mini_dataset/Basale"
+    "image_reference": "Mini_dataset/Basale",
+    "translations": {
+      "en": {
+        "common_name": "Malabar Spinach / Basale Soppu",
+        "scientific_name": "Basella alba",
+        "category": "crop",
+        "description": "A fast-growing, soft-stemmed perennial climbing vine with thick, succulent, mucilaginous oval-to-heart-shaped leaves. Cultivated extensively as a nutritious leafy vegetable.",
+        "medicinal_use": "Valued as a cooling food in traditional diets. Rich in vitamin A, vitamin C, iron, and soluble dietary fiber; traditionally consumed to soothe digestive inflammation and promote bowel regularity.",
+        "toxicity_or_safety_note": "Non-toxic and widely consumed as a cooked culinary green. High in oxalates, so individuals prone to kidney stones should consume in moderation."
+      },
+      "kn": {
+        "common_name": "ಮಲಬಾರ್ ಬಸಳೆ / ಬಸಳೆ ಸೊಪ್ಪು",
+        "scientific_name": "Basella alba",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ವೇಗವಾಗಿ ಬೆಳೆಯುವ, ಮೃದುವಾದ ಕಾಂಡದ ಬಹುವಾರ್ಷಿಕ ಹತ್ತಿಬಳ್ಳಿ. ದಪ್ಪ, ರಸಪೂರ್ಣ, ಲೋಳೆಯ ಗುಣದ ಅಂಡಾಕಾರದಿಂದ ಹೃದಯಾಕಾರದವರೆಗಿನ ಎಲೆಗಳನ್ನು ಹೊಂದಿದೆ. ಪೌಷ್ಟಿಕ ಸೊಪ್ಪಾಗಿ ವ್ಯಾಪಕವಾಗಿ ಬೆಳೆಸಲಾಗುತ್ತದೆ.",
+        "medicinal_use": "ಪಾರಂಪರಿಕ ಆಹಾರದಲ್ಲಿ ತಂಪು ನೀಡುವ ಆಹಾರವೆಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. ವಿಟಮಿನ್ A, ವಿಟಮಿನ್ C, ಕಬ್ಬಿಣ ಮತ್ತು ಕರಗುವ ಆಹಾರ ನಾರುಗಳಿವೆ; ಜೀರ್ಣಾಂಗದ ಉರಿಯೂತ ಶಮನಕ್ಕೆ ಮತ್ತು ಮಲವಿಸರ್ಜನೆ ನಿಯಮಿತವಾಗಿರಲು ಪಾರಂಪರಿಕವಾಗಿ ತಿನ್ನಲಾಗುತ್ತದೆ.",
+        "toxicity_or_safety_note": "ಬೇಯಿಸಿದ ಸೊಪ್ಪಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ವಿಷರಹಿತ ಮತ್ತು ವ್ಯಾಪಕವಾಗಿ ಸೇವಿಸಲಾಗುತ್ತದೆ. ಆಕ್ಸಲೇಟ್‌ಗಳು ಹೆಚ್ಚು; ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳಿಗೆ ಒಳಗಾಗುವವರು ಮಿತವಾಗಿ ಸೇವಿಸಬೇಕು."
+      }
+    }
   },
   "Betel": {
     "common_name": "Betel Leaf / Paan",
@@ -69,7 +195,25 @@
     "description": "An evergreen perennial dioecious creeper belonging to the Piperaceae family, bearing glossy heart-shaped leaves with a pungent, aromatic scent and warm spicy taste.",
     "medicinal_use": "Traditionally chewed post-meals across South Asia as a digestive stimulant, carminative, and breath freshener. Leaf poultices are applied traditionally to reduce local swelling and joint aches.",
     "toxicity_or_safety_note": "Fresh plain betel leaves are generally safe. Health risks (including oral cancers) are strictly associated with the commercial habit of chewing with tobacco, slaked lime, and areca nut.",
-    "image_reference": "Mini_dataset/Betel"
+    "image_reference": "Mini_dataset/Betel",
+    "translations": {
+      "en": {
+        "common_name": "Betel Leaf / Paan",
+        "scientific_name": "Piper betle",
+        "category": "medicinal",
+        "description": "An evergreen perennial dioecious creeper belonging to the Piperaceae family, bearing glossy heart-shaped leaves with a pungent, aromatic scent and warm spicy taste.",
+        "medicinal_use": "Traditionally chewed post-meals across South Asia as a digestive stimulant, carminative, and breath freshener. Leaf poultices are applied traditionally to reduce local swelling and joint aches.",
+        "toxicity_or_safety_note": "Fresh plain betel leaves are generally safe. Health risks (including oral cancers) are strictly associated with the commercial habit of chewing with tobacco, slaked lime, and areca nut."
+      },
+      "kn": {
+        "common_name": "ವೀಳ್ಯದೆಲೆ / ಪಾನ್",
+        "scientific_name": "Piper betle",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "Piperaceae ಕುಟುಂಬದ ಸದಾಹರಿದ್ವರ್ಣ, ಬಹುವಾರ್ಷಿಕ ಹತ್ತಿಬಳ್ಳಿ. ಹೊಳಪುಳ್ಳ ಹೃದಯಾಕಾರದ ಎಲೆಗಳು, ತೀಕ್ಷ್ಣ ಸುಗಂಧ ಮತ್ತು ಮಸಾಲೆಯ ರುಚಿ ಇದರ ಲಕ್ಷಣಗಳು.",
+        "medicinal_use": "ದಕ್ಷಿಣ ಏಷ್ಯಾದಲ್ಲಿ ಊಟದ ನಂತರ ಜೀರ್ಣಕ್ರಿಯೆ ಉತ್ತೇಜಿಸಲು, ಹೊಟ್ಟೆಯ ಗಾಳಿಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಬಾಯಿಯ ವಾಸನೆ ತಾಜಾಗೊಳಿಸಲು ಎಲೆಗಳನ್ನು ಪಾರಂಪರಿಕವಾಗಿ ಜಗಿಯುತ್ತಾರೆ. ಸ್ಥಳೀಯ ಊತ ಮತ್ತು ಕೀಲು ನೋವಿಗೆ ಎಲೆಗಳ ಲೇಪವನ್ನು ಪಾರಂಪರಿಕವಾಗಿ ಹಚ್ಚುವ ಉಲ್ಲೇಖವಿದೆ.",
+        "toxicity_or_safety_note": "ತಾಜಾ, ಸರಳ ವೀಳ್ಯದೆಲೆ ಸಾಮಾನ್ಯವಾಗಿ ಸುರಕ್ಷಿತ. ವಾಣಿಜ್ಯವಾಗಿ ತಂಬಾಕು, ಸುಣ್ಣ ಮತ್ತು ಅಡಿಕೆಯೊಂದಿಗೆ ಜಗಿಯುವ ಅಭ್ಯಾಸಕ್ಕೆ ಬಾಯಿಯ ಕ್ಯಾನ್ಸರ್ ಸೇರಿ ಆರೋಗ್ಯ ಅಪಾಯಗಳಿವೆ; ಈ ಮಿಶ್ರಣವನ್ನು ಸರಳ ಎಲೆಯೊಂದಿಗೆ ಸಮಾನವಾಗಿ ಪರಿಗಣಿಸಬೇಡಿ."
+      }
+    }
   },
   "Brahmi": {
     "common_name": "Brahmi / Water Hyssop",
@@ -78,7 +222,25 @@
     "description": "A creeping, perennial succulent herb with small oblong leaves and solitary white or pale blue flowers, typically flourishing in wet, marshy, or aquatic environments.",
     "medicinal_use": "Celebrated 'Medhya Rasayana' (nootropic cognitive enhancer) in Ayurveda. Contains bacosides traditionally used to improve memory retention, clarity, and reduce anxiety.",
     "toxicity_or_safety_note": "Generally safe in traditional culinary and herbal doses. May cause mild nausea, dry mouth, or increased bowel motility if consumed on an empty stomach. Ensure collection from unpolluted water bodies.",
-    "image_reference": "Mini_dataset/Brahmi"
+    "image_reference": "Mini_dataset/Brahmi",
+    "translations": {
+      "en": {
+        "common_name": "Brahmi / Water Hyssop",
+        "scientific_name": "Bacopa monnieri",
+        "category": "medicinal",
+        "description": "A creeping, perennial succulent herb with small oblong leaves and solitary white or pale blue flowers, typically flourishing in wet, marshy, or aquatic environments.",
+        "medicinal_use": "Celebrated 'Medhya Rasayana' (nootropic cognitive enhancer) in Ayurveda. Contains bacosides traditionally used to improve memory retention, clarity, and reduce anxiety.",
+        "toxicity_or_safety_note": "Generally safe in traditional culinary and herbal doses. May cause mild nausea, dry mouth, or increased bowel motility if consumed on an empty stomach. Ensure collection from unpolluted water bodies."
+      },
+      "kn": {
+        "common_name": "ಬ್ರಾಹ್ಮಿ / ನೀರಿನ ಹೈಸೋಪ್",
+        "scientific_name": "Bacopa monnieri",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಹರಡುವ, ಬಹುವಾರ್ಷಿಕ ರಸಪೂರ್ಣ ಮೂಲಿಕೆ. ಸಣ್ಣ ಉದ್ದವಾದ ಎಲೆಗಳು ಮತ್ತು ಪ್ರತ್ಯೇಕ ಬಿಳಿ ಅಥವಾ ತೆಳು ನೀಲಿ ಹೂಗಳನ್ನು ಹೊಂದಿದೆ. ತೇವದ, ಜೌಗು ಅಥವಾ ನೀರಿನ ವಾತಾವರಣದಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಚೆನ್ನಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದದಲ್ಲಿ ‘ಮೇಧ್ಯ ರಸಾಯನ’ (ಮನಸ್ಸು/ಬುದ್ಧಿಗೆ ಸಂಬಂಧಿಸಿದ ಪಾರಂಪರಿಕ ತಯಾರಿ) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ. Bacoside ಅಂಶಗಳನ್ನು ಸ್ಮರಣೆ, ಮನಸ್ಸಿನ ಸ್ಪಷ್ಟತೆ ಮತ್ತು ಆತಂಕ ಕಡಿಮೆ ಮಾಡಲು ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಿರುವ ಉಲ್ಲೇಖವಿದೆ; ಇದನ್ನು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆ ಎಂದು ಅರ್ಥೈಸಬಾರದು.",
+        "toxicity_or_safety_note": "ಪಾರಂಪರಿಕ ಆಹಾರ ಮತ್ತು ಗಿಡಮೂಲಿಕೆ ಬಳಕೆಯ ಪ್ರಮಾಣಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಸುರಕ್ಷಿತವೆಂದು ಹೇಳಲಾಗುತ್ತದೆ. ಖಾಲಿ ಹೊಟ್ಟೆಯಲ್ಲಿ ಸೇವಿಸಿದರೆ ಸಣ್ಣ ವಾಕರಿಕೆ, ಬಾಯಿ ಒಣಗುವುದು ಅಥವಾ ಮಲವಿಸರ್ಜನೆ ಹೆಚ್ಚಾಗಬಹುದು. ಮಾಲಿನ್ಯವಿಲ್ಲದ ನೀರಿನ ಪ್ರದೇಶದಿಂದ ಮಾತ್ರ ಸಂಗ್ರಹಿಸಿ."
+      }
+    }
   },
   "Bringaraja": {
     "common_name": "Bhringraj / False Daisy",
@@ -87,7 +249,25 @@
     "description": "A small, branched annual or perennial herb with rough, lanceolate leaves and tiny white daisy-like flower heads. Commonly found in moist roadsides and field margins.",
     "medicinal_use": "Known as the 'King of Hair' in Ayurveda (Keshya herb); traditionally infused in oils to promote hair growth and prevent premature greying. Also traditionally employed as a liver and hepatic supportive herb.",
     "toxicity_or_safety_note": "Topical oil use is well tolerated. Internal use should be properly dosed under Ayurvedic guidance; excessive intake may cause mild chills or stomach upset.",
-    "image_reference": "Mini_dataset/Bringaraja"
+    "image_reference": "Mini_dataset/Bringaraja",
+    "translations": {
+      "en": {
+        "common_name": "Bhringraj / False Daisy",
+        "scientific_name": "Eclipta prostrata",
+        "category": "medicinal",
+        "description": "A small, branched annual or perennial herb with rough, lanceolate leaves and tiny white daisy-like flower heads. Commonly found in moist roadsides and field margins.",
+        "medicinal_use": "Known as the 'King of Hair' in Ayurveda (Keshya herb); traditionally infused in oils to promote hair growth and prevent premature greying. Also traditionally employed as a liver and hepatic supportive herb.",
+        "toxicity_or_safety_note": "Topical oil use is well tolerated. Internal use should be properly dosed under Ayurvedic guidance; excessive intake may cause mild chills or stomach upset."
+      },
+      "kn": {
+        "common_name": "ಭೃಂಗರಾಜ / ಸುಳ್ಳು ಡೈಸಿ",
+        "scientific_name": "Eclipta prostrata",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಸಣ್ಣ, ಕೊಂಬೆಗಳಿರುವ ವಾರ್ಷಿಕ ಅಥವಾ ಬಹುವಾರ್ಷಿಕ ಮೂಲಿಕೆ. ಒರಟಾದ ಭಲ್ಲೆಯಾಕಾರದ ಎಲೆಗಳು ಮತ್ತು ಸಣ್ಣ ಬಿಳಿ ಡೈಸಿಯಂತ ಹೂಗುಚ್ಛಗಳಿವೆ. ತೇವದ ರಸ್ತೆಬದಿ ಮತ್ತು ಹೊಲದ ಅಂಚುಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಕಾಣುತ್ತದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದದಲ್ಲಿ ‘ಕೇಶ್ಯ’ ಸಸ್ಯವೆಂದು, ಕೂದಲಿನ ಆರೈಕೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿ ಕರೆಯಲಾಗುತ್ತದೆ. ಕೂದಲು ಬೆಳವಣಿಗೆಗೆ ಮತ್ತು ಅಕಾಲಿಕ ಬಿಳಿಮಾಡುವಿಕೆ ತಡೆಯಲು ಎಣ್ಣೆಯಲ್ಲಿ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಲಾಗಿದೆ. ಯಕೃತ್ತಿಗೆ ಬೆಂಬಲ ನೀಡುವ ಪಾರಂಪರಿಕ ಗಿಡಮೂಲಿಕೆಯೆಂದೂ ಬಳಸಲಾಗಿದೆ; ಇವು ಚಿಕಿತ್ಸೆ ಸಾಬೀತುಪಡಿಸುವ ಹೇಳಿಕೆಗಳಲ್ಲ.",
+        "toxicity_or_safety_note": "ಹೊರಗೆ ಹಚ್ಚುವ ಎಣ್ಣೆ ಬಳಕೆ ಸಾಮಾನ್ಯವಾಗಿ ಸಹನೀಯ. ಒಳಗೆ ಸೇವಿಸುವ ಬಳಕೆಯನ್ನು ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಮಾತ್ರ ಮಾಡಬೇಕು; ಅತಿಯಾಗಿ ಸೇವಿಸಿದರೆ ಸಣ್ಣ ಚಳಿ ಅಥವಾ ಹೊಟ್ಟೆ ತೊಂದರೆ ಉಂಟಾಗಬಹುದು."
+      }
+    }
   },
   "Coffee": {
     "common_name": "Coffee Plant",
@@ -105,7 +285,25 @@
     "description": "A small, aromatic tropical tree in the Rutaceae (citrus) family producing pinnate leaves with characteristic distinct fragrance and small, shiny black single-seeded berries.",
     "medicinal_use": "Indispensable culinary staple and traditional Ayurvedic therapeutic herb. Valued for digestive support, anti-dysenteric properties, anti-hyperglycemic research, and hair nourishment.",
     "toxicity_or_safety_note": "The leaves are completely safe and wholesome for culinary consumption. The seeds inside the berries contain toxic alkaloids and must not be consumed.",
-    "image_reference": "Mini_dataset/Curry_Leaf"
+    "image_reference": "Mini_dataset/Curry_Leaf",
+    "translations": {
+      "en": {
+        "common_name": "Curry Leaf / Karivepaku / Meetha Neem",
+        "scientific_name": "Murraya koenigii",
+        "category": "medicinal",
+        "description": "A small, aromatic tropical tree in the Rutaceae (citrus) family producing pinnate leaves with characteristic distinct fragrance and small, shiny black single-seeded berries.",
+        "medicinal_use": "Indispensable culinary staple and traditional Ayurvedic therapeutic herb. Valued for digestive support, anti-dysenteric properties, anti-hyperglycemic research, and hair nourishment.",
+        "toxicity_or_safety_note": "The leaves are completely safe and wholesome for culinary consumption. The seeds inside the berries contain toxic alkaloids and must not be consumed."
+      },
+      "kn": {
+        "common_name": "ಕರಿಬೇವು / ಕರಿಬೇವು ಎಲೆ",
+        "scientific_name": "Murraya koenigii",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "Rutaceae (ಸಿಟ್ರಸ್) ಕುಟುಂಬದ ಸಣ್ಣ ಸುಗಂಧಮಯ ಉಷ್ಣವಲಯದ ಮರ. ವಿಶಿಷ್ಟ ವಾಸನೆಯ ಗರಿಯಾಕಾರದ ಎಲೆಗಳು ಮತ್ತು ಸಣ್ಣ, ಹೊಳೆಯುವ, ಒಂದೇ ಬೀಜದ ಕಪ್ಪು ಹಣ್ಣುಗಳನ್ನು ಕೊಡುತ್ತದೆ.",
+        "medicinal_use": "ಅಡುಗೆಯಲ್ಲಿ ಮುಖ್ಯವಾಗಿ ಬಳಸುವ ಸೊಪ್ಪು ಮತ್ತು ಆಯುರ್ವೇದದಲ್ಲಿ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸುವ ಸಸ್ಯ. ಜೀರ್ಣಕ್ರಿಯೆಗೆ ಬೆಂಬಲ, ಅತಿಸಾರ ತಗ್ಗಿಸುವ ಬಳಕೆ, ರಕ್ತದ ಸಕ್ಕರೆ ಕುರಿತ ಸಂಶೋಧನೆ ಮತ್ತು ಕೂದಲಿನ ಆರೈಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಬಳಕೆಗಳಿವೆ. ಪಾರಂಪರಿಕ ಬಳಕೆ ಮತ್ತು ಸಂಶೋಧನಾ ಉಲ್ಲೇಖಗಳು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯ ಸಮಾನವಲ್ಲ.",
+        "toxicity_or_safety_note": "ಎಲೆಗಳು ಆಹಾರದಲ್ಲಿ ಬಳಸಲು ಸುರಕ್ಷಿತವೆಂದು ದಾಖಲಿಸಲಾಗಿದೆ. ಹಣ್ಣುಗಳೊಳಗಿನ ಬೀಜಗಳಲ್ಲಿ ವಿಷಕಾರಿ ಆಲ್ಕಲಾಯ್ಡ್‌ಗಳಿರುತ್ತವೆ; ಅವನ್ನು ಸೇವಿಸಬೇಡಿ."
+      }
+    }
   },
   "Ekka": {
     "common_name": "Crown Flower / Giant Milkweed / Calotropis / Aak",
@@ -114,7 +312,25 @@
     "description": "A large, drought-hardy shrub with thick waxy leaves, pale violet or white crown-shaped flowers, and copious milky latex throughout all plant tissues. Common in wastelands and roadsides.",
     "medicinal_use": "Traditionally processed by experienced Ayurvedic practitioners in purified micro-doses (Shodhana) for severe rheumatic pains, skin diseases, and asthma.",
     "toxicity_or_safety_note": "WARNING: High toxicity. The plant contains potent cardiac glycosides (calotropin, calotoxin). The milky sap causes blistering contact dermatitis and irreversible corneal damage if it contacts the eyes. Highly dangerous if ingested.",
-    "image_reference": "Mini_dataset/Ekka"
+    "image_reference": "Mini_dataset/Ekka",
+    "translations": {
+      "en": {
+        "common_name": "Crown Flower / Giant Milkweed / Calotropis / Aak",
+        "scientific_name": "Calotropis gigantea",
+        "category": "weed",
+        "description": "A large, drought-hardy shrub with thick waxy leaves, pale violet or white crown-shaped flowers, and copious milky latex throughout all plant tissues. Common in wastelands and roadsides.",
+        "medicinal_use": "Traditionally processed by experienced Ayurvedic practitioners in purified micro-doses (Shodhana) for severe rheumatic pains, skin diseases, and asthma.",
+        "toxicity_or_safety_note": "WARNING: High toxicity. The plant contains potent cardiac glycosides (calotropin, calotoxin). The milky sap causes blistering contact dermatitis and irreversible corneal damage if it contacts the eyes. Highly dangerous if ingested."
+      },
+      "kn": {
+        "common_name": "ಎಕ್ಕ / ಕಿರೀಟ ಹೂ / ದೈತ್ಯ ಹಾಲುಮರ / ಆಕ್",
+        "scientific_name": "Calotropis gigantea",
+        "category": "ಕಳೆ ಸಸ್ಯ",
+        "description": "ಬರವನ್ನು ತಾಳುವ ದೊಡ್ಡ ಪೊದೆಸಸ್ಯ. ದಪ್ಪ ಮೇಣದಂಥ ಎಲೆಗಳು, ತೆಳು ನೇರಳೆ ಅಥವಾ ಬಿಳಿ ಕಿರೀಟಾಕಾರದ ಹೂಗಳು ಮತ್ತು ಸಸ್ಯದ ಎಲ್ಲಾ ಭಾಗಗಳಲ್ಲಿ ಹಾಲಿನಂತ ಲ್ಯಾಟೆಕ್ಸ್ ಇರುತ್ತದೆ. ಪಾಳುಭೂಮಿ ಮತ್ತು ರಸ್ತೆಬದಿಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಬೆಳೆಯುತ್ತದೆ.",
+        "medicinal_use": "ಶೋಧನೆ (ಶುದ್ಧೀಕರಣ) ಮಾಡಿದ ನಂತರ ಅತಿ ಸಣ್ಣ ಪ್ರಮಾಣಗಳಲ್ಲಿ, ಅನುಭವಿ ಆಯುರ್ವೇದ ವೈದ್ಯರು ತೀವ್ರ ಸಂಧಿವಾತ ನೋವು, ಚರ್ಮದ ಕಾಯಿಲೆ ಮತ್ತು ಆಸ್ತಮಾಕ್ಕೆ ಬಳಸುವ ಪಾರಂಪರಿಕ ಉಲ್ಲೇಖವಿದೆ. ಇದು ಹೆಚ್ಚು ವಿಷಕಾರಿ ಸಸ್ಯ; ಸ್ವಯಂ ಔಷಧೀಯ ಬಳಕೆ ಬೇಡ.",
+        "toxicity_or_safety_note": "ಎಚ್ಚರಿಕೆ: ಹೆಚ್ಚು ವಿಷಕಾರಿ. Calotropin ಮತ್ತು calotoxin ಎಂಬ ಹೃದಯದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವ ಗ್ಲೈಕೋಸೈಡ್‌ಗಳನ್ನು ಹೊಂದಿದೆ. ಹಾಲಿನಂತ ರಸ ಚರ್ಮದಲ್ಲಿ ಗುಳ್ಳೆ ಮತ್ತು ಉರಿಯೂತ ಉಂಟುಮಾಡಬಹುದು; ಕಣ್ಣಿಗೆ ತಾಗಿದರೆ ಶಾಶ್ವತ ಕಾರ್ನಿಯಾ ಹಾನಿ ಸಂಭವಿಸಬಹುದು. ನುಂಗಿದರೆ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ."
+      }
+    }
   },
   "Ganike": {
     "common_name": "Black Nightshade / Manathakkali / Ganike Soppu",
@@ -123,7 +339,25 @@
     "description": "A short-lived herbaceous plant with ovate leaves, nodding white star-shaped flowers, and small globose berries that turn purplish-black when fully ripe.",
     "medicinal_use": "Cooked leaves and ripe black berries are traditionally consumed in South Indian folk medicine and Ayurveda to heal mouth ulcers, reduce gastric acidity, and promote liver recovery.",
     "toxicity_or_safety_note": "CAUTION: Unripe green berries and raw foliage contain toxic glycoalkaloids (solanine). Green berries must never be eaten. Leaves must be thoroughly cooked before culinary ingestion.",
-    "image_reference": "Mini_dataset/Ganike"
+    "image_reference": "Mini_dataset/Ganike",
+    "translations": {
+      "en": {
+        "common_name": "Black Nightshade / Manathakkali / Ganike Soppu",
+        "scientific_name": "Solanum nigrum",
+        "category": "medicinal",
+        "description": "A short-lived herbaceous plant with ovate leaves, nodding white star-shaped flowers, and small globose berries that turn purplish-black when fully ripe.",
+        "medicinal_use": "Cooked leaves and ripe black berries are traditionally consumed in South Indian folk medicine and Ayurveda to heal mouth ulcers, reduce gastric acidity, and promote liver recovery.",
+        "toxicity_or_safety_note": "CAUTION: Unripe green berries and raw foliage contain toxic glycoalkaloids (solanine). Green berries must never be eaten. Leaves must be thoroughly cooked before culinary ingestion."
+      },
+      "kn": {
+        "common_name": "ಕಾಕೆಸೊಪ್ಪು / ಮನತ್ತಕ್ಕಾಳಿ / ಗಾಣಿಕೆ ಸೊಪ್ಪು",
+        "scientific_name": "Solanum nigrum",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಅಲ್ಪಾಯುಷಿ ಮೂಲಿಕೆ. ಅಂಡಾಕಾರದ ಎಲೆಗಳು, ಕೆಳಗೆ ಬಾಗಿರುವ ಬಿಳಿ ನಕ್ಷತ್ರಾಕಾರದ ಹೂಗಳು ಮತ್ತು ಸಂಪೂರ್ಣ ಮಾಗಿದಾಗ ನೇರಳೆ-ಕಪ್ಪಾಗುವ ಸಣ್ಣ ಗೋಳಾಕಾರದ ಹಣ್ಣುಗಳಿವೆ.",
+        "medicinal_use": "ದಕ್ಷಿಣ ಭಾರತದ ಜನಪದ ವೈದ್ಯ ಪದ್ಧತಿ ಮತ್ತು ಆಯುರ್ವೇದದಲ್ಲಿ ಬೇಯಿಸಿದ ಎಲೆಗಳು ಹಾಗೂ ಮಾಗಿದ ಕಪ್ಪು ಹಣ್ಣುಗಳನ್ನು ಬಾಯಿಯ ಹುಣ್ಣುಗಳಿಗೆ, ಹೊಟ್ಟೆಯ ಆಮ್ಲತೆ ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಯಕೃತ್ತಿನ ಚೇತರಿಕೆಗೆ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಿರುವ ಉಲ್ಲೇಖವಿದೆ. ಇದು ಚಿಕಿತ್ಸಾ ಪರಿಣಾಮ ಸಾಬೀತುಪಡಿಸುವುದಿಲ್ಲ.",
+        "toxicity_or_safety_note": "ಎಚ್ಚರಿಕೆ: ಮಾಗದ ಹಸಿರು ಹಣ್ಣುಗಳು ಮತ್ತು ಹಸಿ ಎಲೆಗಳಲ್ಲಿ ವಿಷಕಾರಿ glycoalkaloids (solanine) ಇರಬಹುದು. ಹಸಿರು ಹಣ್ಣುಗಳನ್ನು ಎಂದಿಗೂ ತಿನ್ನಬೇಡಿ. ಎಲೆಗಳನ್ನು ಆಹಾರವಾಗಿ ಸೇವಿಸುವ ಮೊದಲು ಸಂಪೂರ್ಣವಾಗಿ ಬೇಯಿಸಬೇಕು."
+      }
+    }
   },
   "Ginger": {
     "common_name": "Ginger / Adrak / Shunti",
@@ -132,7 +366,25 @@
     "description": "A herbaceous perennial flowering plant that produces annual pseudostems bearing narrow leaf blades and pungent, aromatic, knobby underground rhizomes.",
     "medicinal_use": "Universally valued culinary spice and Ayurvedic 'universal medicine' (Mahaushadhi). Extensively used for relieving nausea, motion sickness, digestive gas, and respiratory congestion.",
     "toxicity_or_safety_note": "Very safe for culinary and standard medicinal use. In excessively high amounts, it may aggravate heartburn or interact with anticoagulant medications.",
-    "image_reference": "Mini_dataset/Ginger"
+    "image_reference": "Mini_dataset/Ginger",
+    "translations": {
+      "en": {
+        "common_name": "Ginger / Adrak / Shunti",
+        "scientific_name": "Zingiber officinale",
+        "category": "crop",
+        "description": "A herbaceous perennial flowering plant that produces annual pseudostems bearing narrow leaf blades and pungent, aromatic, knobby underground rhizomes.",
+        "medicinal_use": "Universally valued culinary spice and Ayurvedic 'universal medicine' (Mahaushadhi). Extensively used for relieving nausea, motion sickness, digestive gas, and respiratory congestion.",
+        "toxicity_or_safety_note": "Very safe for culinary and standard medicinal use. In excessively high amounts, it may aggravate heartburn or interact with anticoagulant medications."
+      },
+      "kn": {
+        "common_name": "ಶುಂಠಿ / ಅದ್ರಕ್",
+        "scientific_name": "Zingiber officinale",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ವಾರ್ಷಿಕವಾಗಿ ಕಾಣುವ ಸುಳ್ಳು ಕಾಂಡಗಳು ಮತ್ತು ಕಿರಿದಾದ ಎಲೆಗಳನ್ನು ಹೊಂದಿರುವ ಬಹುವಾರ್ಷಿಕ ಹೂಬಿಡುವ ಮೂಲಿಕೆ. ನೆಲದಡಿ ತೀಕ್ಷ್ಣ ರುಚಿ ಮತ್ತು ಸುಗಂಧವಿರುವ ಗಂಟುಗಳಂತಿರುವ ಬೇರುಕಾಂಡಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ.",
+        "medicinal_use": "ಅಡುಗೆಯ ಮಸಾಲೆ ಮತ್ತು ಆಯುರ್ವೇದದ ‘ಮಹೌಷಧಿ’ ಎಂದು ಕರೆಯಲ್ಪಡುವ ಪಾರಂಪರಿಕ ಪದಾರ್ಥ. ವಾಕರಿಕೆ, ಪ್ರಯಾಣದ ಅಸ್ವಸ್ಥತೆ, ಜೀರ್ಣಾಂಗದ ಗಾಳಿ ಮತ್ತು ಉಸಿರಾಟದ ಕಟ್ಟುವಿಕೆಗೆ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಲಾಗಿದೆ. ಈ ಬಳಕೆಗಳು ವೈದ್ಯಕೀಯ ಪರಿಣಾಮದ ಖಾತರಿಯಲ್ಲ.",
+        "toxicity_or_safety_note": "ಅಡುಗೆಯ ಸಾಮಾನ್ಯ ಮತ್ತು ಪ್ರಮಾಣಿತ ಔಷಧೀಯ ಬಳಕೆಯಲ್ಲಿ ಸುರಕ್ಷಿತವೆಂದು ಹೇಳಲಾಗಿದೆ. ಅತಿಯಾದ ಪ್ರಮಾಣ ಎದೆಯುರಿಯನ್ನು ಹೆಚ್ಚಿಸಬಹುದು ಅಥವಾ ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟುವಿಕೆ ತಡೆಯುವ ಔಷಧಿಗಳೊಂದಿಗೆ ಪರಸ್ಪರ ಕ್ರಿಯೆ ಉಂಟುಮಾಡಬಹುದು."
+      }
+    }
   },
   "Hibiscus": {
     "common_name": "China Rose / Hibiscus / Gudhal",
@@ -141,7 +393,25 @@
     "description": "A bushy, evergreen shrub with glossy ovate leaves and large, conspicuous trumpet-shaped blossoms with prominent extended stamen columns, commonly vibrant red.",
     "medicinal_use": "Flowers and leaves are widely used in traditional hair care oils and natural shampoos to condition the scalp. Flower teas are used traditionally as a cooling, mild diuretic and soothing remedy.",
     "toxicity_or_safety_note": "Generally considered non-toxic. High doses of concentrated extracts should be avoided during pregnancy due to potential emmenagogue (uterine-stimulating) effects.",
-    "image_reference": "Mini_dataset/Hibiscus"
+    "image_reference": "Mini_dataset/Hibiscus",
+    "translations": {
+      "en": {
+        "common_name": "China Rose / Hibiscus / Gudhal",
+        "scientific_name": "Hibiscus rosa-sinensis",
+        "category": "medicinal",
+        "description": "A bushy, evergreen shrub with glossy ovate leaves and large, conspicuous trumpet-shaped blossoms with prominent extended stamen columns, commonly vibrant red.",
+        "medicinal_use": "Flowers and leaves are widely used in traditional hair care oils and natural shampoos to condition the scalp. Flower teas are used traditionally as a cooling, mild diuretic and soothing remedy.",
+        "toxicity_or_safety_note": "Generally considered non-toxic. High doses of concentrated extracts should be avoided during pregnancy due to potential emmenagogue (uterine-stimulating) effects."
+      },
+      "kn": {
+        "common_name": "ದಾಸವಾಳ / ಚೈನಾ ರೋಸ್ / ಗುಡ್ಹಲ್",
+        "scientific_name": "Hibiscus rosa-sinensis",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಹೊಳಪುಳ್ಳ ಅಂಡಾಕಾರದ ಎಲೆಗಳು ಮತ್ತು ಉದ್ದವಾಗಿ ಕಾಣುವ ಕೇಸರದ ಕಂಬವಿರುವ ದೊಡ್ಡ ಕೊಳವೆಯಾಕಾರದ ಹೂಗಳನ್ನು ಹೊಂದಿರುವ ದಟ್ಟ ಸದಾಹರಿದ್ವರ್ಣ ಪೊದೆಸಸ್ಯ. ಹೂಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಗಾಢ ಕೆಂಪಾಗಿರುತ್ತವೆ.",
+        "medicinal_use": "ಹೂ ಮತ್ತು ಎಲೆಗಳನ್ನು ತಲೆಚರ್ಮದ ಆರೈಕೆಗಾಗಿ ಪಾರಂಪರಿಕ ಕೂದಲಿನ ಎಣ್ಣೆ ಮತ್ತು ನೈಸರ್ಗಿಕ ಶಾಂಪೂಗಳಲ್ಲಿ ಬಳಸುತ್ತಾರೆ. ಹೂವಿನ ಚಹಾವನ್ನು ತಂಪು ನೀಡುವ, ಸೌಮ್ಯ ಮೂತ್ರವರ್ಧಕ ಮತ್ತು ಸಮಾಧಾನಕಾರಿ ಪಾರಂಪರಿಕ ಬಳಕೆಯಾಗಿ ಸೇವಿಸುವ ಉಲ್ಲೇಖವಿದೆ.",
+        "toxicity_or_safety_note": "ಸಾಮಾನ್ಯವಾಗಿ ವಿಷರಹಿತವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಗರ್ಭಾಶಯದ ಸಂಕೋಚನ ಉಂಟುಮಾಡುವ ಸಾಧ್ಯತೆಯಿಂದ, ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಸಾಂದ್ರ ಸಾರಗಳ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣವನ್ನು ತಪ್ಪಿಸಿ."
+      }
+    }
   },
   "Lantana": {
     "common_name": "Wild Sage / Tickberry / Lantana",
@@ -150,7 +420,25 @@
     "description": "A heavily branched, scrambling perennial woody shrub with ovate serrated rough leaves, pungent aroma, and compact flower heads containing multiple multicolored florets.",
     "medicinal_use": "Has minor regional ethnomedicinal uses in poultices for wounds, but generally avoided in standardized herbal systems due to widespread toxicity.",
     "toxicity_or_safety_note": "WARNING: Severe invasive weed and toxic plant. Foliage and unripe green berries contain triterpenoids (lantadene A and B) that cause liver damage, photosensitization, and potential mortality in livestock and pets.",
-    "image_reference": "Mini_dataset/Lantana"
+    "image_reference": "Mini_dataset/Lantana",
+    "translations": {
+      "en": {
+        "common_name": "Wild Sage / Tickberry / Lantana",
+        "scientific_name": "Lantana camara",
+        "category": "weed",
+        "description": "A heavily branched, scrambling perennial woody shrub with ovate serrated rough leaves, pungent aroma, and compact flower heads containing multiple multicolored florets.",
+        "medicinal_use": "Has minor regional ethnomedicinal uses in poultices for wounds, but generally avoided in standardized herbal systems due to widespread toxicity.",
+        "toxicity_or_safety_note": "WARNING: Severe invasive weed and toxic plant. Foliage and unripe green berries contain triterpenoids (lantadene A and B) that cause liver damage, photosensitization, and potential mortality in livestock and pets."
+      },
+      "kn": {
+        "common_name": "ಕಾಡು ಋಷಿ / ಟಿಕ್‌ಬೆರಿ / ಲ್ಯಾಂಟಾನಾ",
+        "scientific_name": "Lantana camara",
+        "category": "ಕಳೆ ಸಸ್ಯ",
+        "description": "ಹೆಚ್ಚು ಕೊಂಬೆಗಳಿರುವ, ಹರಡಿ ಬೆಳೆಯುವ ಬಹುವಾರ್ಷಿಕ ಮರದಂಥ ಪೊದೆಸಸ್ಯ. ಅಂಡಾಕಾರದ ದಂತುರ, ಒರಟು ಎಲೆಗಳು, ತೀಕ್ಷ್ಣ ವಾಸನೆ ಮತ್ತು ಹಲವಾರು ಬಣ್ಣದ ಸಣ್ಣ ಹೂಗಳಿಂದ ಕೂಡಿದ ಗುಂಡಗಿನ ಹೂಗುಚ್ಛಗಳಿವೆ.",
+        "medicinal_use": "ಗಾಯಗಳಿಗೆ ಲೇಪವಾಗಿ ಕೆಲವು ಸ್ಥಳೀಯ ಜನಪದ ಔಷಧೀಯ ಬಳಕೆಗಳ ಉಲ್ಲೇಖವಿದೆ. ವ್ಯಾಪಕ ವಿಷಕಾರಿತ್ವದಿಂದ ಪ್ರಮಾಣಿತ ಗಿಡಮೂಲಿಕೆ ಪದ್ಧತಿಗಳಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸುವುದಿಲ್ಲ. ಈ ಉಲ್ಲೇಖವನ್ನು ಬಳಕೆಯ ಶಿಫಾರಸಾಗಿ ಪರಿಗಣಿಸಬೇಡಿ.",
+        "toxicity_or_safety_note": "ಎಚ್ಚರಿಕೆ: ತೀವ್ರವಾಗಿ ಹರಡುವ ಮತ್ತು ವಿಷಕಾರಿ ಸಸ್ಯ. ಎಲೆಗಳು ಹಾಗೂ ಮಾಗದ ಹಸಿರು ಹಣ್ಣುಗಳಲ್ಲಿ lantadene A ಮತ್ತು B ಎಂಬ triterpenoids ಇರುತ್ತವೆ; ಇವು ಪಶುಗಳು ಮತ್ತು ಸಾಕುಪ್ರಾಣಿಗಳಲ್ಲಿ ಯಕೃತ್ತಿನ ಹಾನಿ, ಬೆಳಕಿಗೆ ಅತಿಸಂವೇದನೆ ಮತ್ತು ಸಾವಿನ ಅಪಾಯ ಉಂಟುಮಾಡಬಹುದು."
+      }
+    }
   },
   "Mango": {
     "common_name": "Mango Tree / Aam",
@@ -159,7 +447,25 @@
     "description": "A large evergreen canopy tree native to South Asia with long, leathery dark green leaves and clusters of prized, sweet, aromatic tropical stone fruits.",
     "medicinal_use": "In Ayurveda, tender mango leaves are traditionally steeped into infusions for blood sugar management; the bark is used as an astringent for diarrhea; ripe fruit nourishes tissues.",
     "toxicity_or_safety_note": "Fruit and boiled leaf infusions are safe. Tree sap and peel contain urushiol-like compounds that can trigger contact dermatitis in hypersensitive individuals.",
-    "image_reference": "Mini_dataset/Mango"
+    "image_reference": "Mini_dataset/Mango",
+    "translations": {
+      "en": {
+        "common_name": "Mango Tree / Aam",
+        "scientific_name": "Mangifera indica",
+        "category": "crop",
+        "description": "A large evergreen canopy tree native to South Asia with long, leathery dark green leaves and clusters of prized, sweet, aromatic tropical stone fruits.",
+        "medicinal_use": "In Ayurveda, tender mango leaves are traditionally steeped into infusions for blood sugar management; the bark is used as an astringent for diarrhea; ripe fruit nourishes tissues.",
+        "toxicity_or_safety_note": "Fruit and boiled leaf infusions are safe. Tree sap and peel contain urushiol-like compounds that can trigger contact dermatitis in hypersensitive individuals."
+      },
+      "kn": {
+        "common_name": "ಮಾವಿನ ಮರ / ಮಾವು",
+        "scientific_name": "Mangifera indica",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ದಕ್ಷಿಣ ಏಷ್ಯಾದ ಮೂಲದ ದೊಡ್ಡ ಸದಾಹರಿದ್ವರ್ಣ ಮರ. ಉದ್ದ, ಚರ್ಮದಂಥ ಗಾಢ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ಸಿಹಿ, ಸುಗಂಧದ ಉಷ್ಣವಲಯದ ಕಲ್ಲುಹಣ್ಣುಗಳ ಗುಚ್ಛಗಳನ್ನು ಹೊಂದಿದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದದಲ್ಲಿ ಎಳೆಯ ಮಾವಿನ ಎಲೆಗಳನ್ನು ರಕ್ತದ ಸಕ್ಕರೆ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಕಷಾಯ/ಪಾನೀಯವಾಗಿ, ತೊಗಟೆಯನ್ನು ಅತಿಸಾರಕ್ಕೆ ಕಷಾಯ ಗುಣದ ಪದಾರ್ಥವಾಗಿ ಮತ್ತು ಮಾಗಿದ ಹಣ್ಣನ್ನು ಪೋಷಕ ಆಹಾರವಾಗಿ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ. ಇವು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯ ಹೇಳಿಕೆಗಳಲ್ಲ.",
+        "toxicity_or_safety_note": "ಹಣ್ಣು ಮತ್ತು ಕುದಿಸಿದ ಎಲೆಗಳ ಪಾನೀಯ ಸುರಕ್ಷಿತವೆಂದು ದಾಖಲಿಸಲಾಗಿದೆ. ಮರದ ರಸ ಮತ್ತು ಸಿಪ್ಪೆಯಲ್ಲಿರುವ urushiol-ಹೋಲುವ ಸಂಯುಕ್ತಗಳು ಸಂವೇದನಾಶೀಲರಲ್ಲಿ ಸಂಪರ್ಕ ಚರ್ಮದ ಉರಿಯೂತ ಉಂಟುಮಾಡಬಹುದು."
+      }
+    }
   },
   "Mint": {
     "common_name": "Mint / Pudina",
@@ -168,7 +474,25 @@
     "description": "An aromatic perennial herb with square stems, serrated opposite green leaves, and a characteristic refreshing cooling scent driven by high menthol content.",
     "medicinal_use": "Widely used in traditional medicine and cuisine for settling indigestion, easing flatulence, relieving tension headaches, and clearing nasal and throat congestion.",
     "toxicity_or_safety_note": "Safe as a culinary herb and tea. Concentrated pure essential oil of peppermint/mint must never be ingested directly or applied undiluted to infants' faces.",
-    "image_reference": "Mini_dataset/Mint"
+    "image_reference": "Mini_dataset/Mint",
+    "translations": {
+      "en": {
+        "common_name": "Mint / Pudina",
+        "scientific_name": "Mentha",
+        "category": "medicinal",
+        "description": "An aromatic perennial herb with square stems, serrated opposite green leaves, and a characteristic refreshing cooling scent driven by high menthol content.",
+        "medicinal_use": "Widely used in traditional medicine and cuisine for settling indigestion, easing flatulence, relieving tension headaches, and clearing nasal and throat congestion.",
+        "toxicity_or_safety_note": "Safe as a culinary herb and tea. Concentrated pure essential oil of peppermint/mint must never be ingested directly or applied undiluted to infants' faces."
+      },
+      "kn": {
+        "common_name": "ಪುದೀನಾ / ಮಿಂಟ್",
+        "scientific_name": "Mentha",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಸುಗಂಧವುಳ್ಳ ಬಹುವಾರ್ಷಿಕ ಮೂಲಿಕೆ. ಚೌಕಾಕಾರದ ಕಾಂಡಗಳು, ಎದುರು ಎದುರಾಗಿ ಬೆಳೆಯುವ ದಂತುರ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು menthol‌ನಿಂದ ಬರುವ ತಾಜಾ ತಂಪಿನ ವಾಸನೆ ಇದರ ಲಕ್ಷಣಗಳು.",
+        "medicinal_use": "ಜೀರ್ಣದ ಅಸ್ವಸ್ಥತೆ ಮತ್ತು ಹೊಟ್ಟೆಯ ಗಾಳಿಗೆ, ಒತ್ತಡದ ತಲೆನೋವಿಗೆ ಮತ್ತು ಮೂಗು/ಗಂಟಲಿನ ಕಟ್ಟುವಿಕೆಗೆ ಅಡುಗೆ ಹಾಗೂ ಪಾರಂಪರಿಕ ಬಳಕೆಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ. ಈ ಬಳಕೆಗಳು ಚಿಕಿತ್ಸೆಯ ಭರವಸೆಯಲ್ಲ.",
+        "toxicity_or_safety_note": "ಅಡುಗೆಯ ಸೊಪ್ಪು ಮತ್ತು ಚಹಾವಾಗಿ ಸುರಕ್ಷಿತವೆಂದು ಹೇಳಲಾಗಿದೆ. ಪೆಪ್ಪರ್‌ಮಿಂಟ್/ಮಿಂಟ್‌ನ ಸಾಂದ್ರ ಶುದ್ಧ ಸಾರಭೂತ ಎಣ್ಣೆಯನ್ನು ನೇರವಾಗಿ ಸೇವಿಸಬೇಡಿ ಅಥವಾ ದುರ್ಬಲಗೊಳಿಸದೆ ಶಿಶುಗಳ ಮುಖಕ್ಕೆ ಹಚ್ಚಬೇಡಿ."
+      }
+    }
   },
   "Palak(Spinach)": {
     "common_name": "Spinach / Palak",
@@ -177,7 +501,25 @@
     "description": "An edible annual flowering plant cultivated globally for its tender, crisp, succulent, dark green rosette leaves that can be eaten raw or cooked.",
     "medicinal_use": "Nutrient powerhouse rich in iron, folate, calcium, and carotenoids. Emphasized in dietary regimens for strengthening blood hemoglobin and supporting cellular health.",
     "toxicity_or_safety_note": "Wholesome food. Contains soluble oxalates; individuals predisposed to calcium oxalate nephrolithiasis (kidney stones) should moderate intake and cook rather than consume raw in excess.",
-    "image_reference": "Mini_dataset/Palak(Spinach)"
+    "image_reference": "Mini_dataset/Palak(Spinach)",
+    "translations": {
+      "en": {
+        "common_name": "Spinach / Palak",
+        "scientific_name": "Spinacia oleracea",
+        "category": "crop",
+        "description": "An edible annual flowering plant cultivated globally for its tender, crisp, succulent, dark green rosette leaves that can be eaten raw or cooked.",
+        "medicinal_use": "Nutrient powerhouse rich in iron, folate, calcium, and carotenoids. Emphasized in dietary regimens for strengthening blood hemoglobin and supporting cellular health.",
+        "toxicity_or_safety_note": "Wholesome food. Contains soluble oxalates; individuals predisposed to calcium oxalate nephrolithiasis (kidney stones) should moderate intake and cook rather than consume raw in excess."
+      },
+      "kn": {
+        "common_name": "ಪಾಲಕ್ / ಸ್ಪಿನಾಚ್ ಸೊಪ್ಪು",
+        "scientific_name": "Spinacia oleracea",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ಮೃದು, ಗರಿಗರಿಯಾದ, ರಸಪೂರ್ಣ ಗಾಢ ಹಸಿರು ಎಲೆಗಳ ಗುಚ್ಛವಾಗಿ ಬೆಳೆಯುವ, ಕಚ್ಚಾ ಅಥವಾ ಬೇಯಿಸಿ ತಿನ್ನಬಹುದಾದ ವಾರ್ಷಿಕ ಹೂಬಿಡುವ ಸಸ್ಯ. ಜಗತ್ತಿನಾದ್ಯಂತ ಬೆಳೆಸಲಾಗುತ್ತದೆ.",
+        "medicinal_use": "ಕಬ್ಬಿಣ, folate, calcium ಮತ್ತು carotenoids ಇರುವ ಪೌಷ್ಟಿಕ ಆಹಾರ. ರಕ್ತದ ಹಿಮೋಗ್ಲೋಬಿನ್ ಬಲಪಡಿಸಲು ಮತ್ತು ದೇಹಕೋಶಗಳ ಆರೋಗ್ಯಕ್ಕೆ ಆಹಾರ ಕ್ರಮಗಳಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ; ಇದು ರೋಗಚಿಕಿತ್ಸೆಯ ಭರವಸೆ ಅಲ್ಲ.",
+        "toxicity_or_safety_note": "ಪೌಷ್ಟಿಕ ಆಹಾರ. ಕರಗುವ oxalates ಇರುತ್ತವೆ; calcium oxalate ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳಿಗೆ ಒಳಗಾಗುವವರು ಮಿತವಾಗಿ ತಿನ್ನಬೇಕು ಮತ್ತು ಕಚ್ಚಾ ರೂಪದಲ್ಲಿ ಹೆಚ್ಚು ಸೇವಿಸುವುದಕ್ಕಿಂತ ಬೇಯಿಸಿ ತಿನ್ನಬೇಕು."
+      }
+    }
   },
   "Pepper": {
     "common_name": "Black Pepper / Kali Mirch / Maricha",
@@ -186,7 +528,25 @@
     "description": "A perennial woody climbing vine that clings to support trees via adventitious roots, producing spikes of small round drupes that are harvested and dried into black peppercorns.",
     "medicinal_use": "Referred to as the 'King of Spices' and a primary component of Ayurveda's Trikatu formula. Piperine enhances digestion, stimulates bio-availability of other nutrients, and relieves sinus cold.",
     "toxicity_or_safety_note": "Safe in normal culinary amounts. Excessive consumption can irritate gastric mucosa and cause heartburn. May affect hepatic absorption of certain prescription drugs.",
-    "image_reference": "Mini_dataset/Pepper"
+    "image_reference": "Mini_dataset/Pepper",
+    "translations": {
+      "en": {
+        "common_name": "Black Pepper / Kali Mirch / Maricha",
+        "scientific_name": "Piper nigrum",
+        "category": "crop",
+        "description": "A perennial woody climbing vine that clings to support trees via adventitious roots, producing spikes of small round drupes that are harvested and dried into black peppercorns.",
+        "medicinal_use": "Referred to as the 'King of Spices' and a primary component of Ayurveda's Trikatu formula. Piperine enhances digestion, stimulates bio-availability of other nutrients, and relieves sinus cold.",
+        "toxicity_or_safety_note": "Safe in normal culinary amounts. Excessive consumption can irritate gastric mucosa and cause heartburn. May affect hepatic absorption of certain prescription drugs."
+      },
+      "kn": {
+        "common_name": "ಕರಿಮೆಣಸು / ಕಾಳುಮೆಣಸು",
+        "scientific_name": "Piper nigrum",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ಆಧಾರ ಮರಗಳಿಗೆ ಗಾಳಿಬೇರುಗಳ ಮೂಲಕ ಅಂಟಿಕೊಂಡು ಬೆಳೆಯುವ ಬಹುವಾರ್ಷಿಕ ಮರದಂಥ ಹತ್ತಿಬಳ್ಳಿ. ಸಣ್ಣ ಗೋಳಾಕಾರದ ಹಣ್ಣುಗಳ ತೆನೆಗಳನ್ನು ಕೊಡುತ್ತದೆ; ಅವನ್ನು ಕೊಯ್ದು ಒಣಗಿಸಿ ಕರಿಮೆಣಸಿನ ಕಾಳುಗಳನ್ನಾಗಿಸುತ್ತಾರೆ.",
+        "medicinal_use": "‘ಮಸಾಲೆಗಳ ರಾಜ’ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ ಮತ್ತು ಆಯುರ್ವೇದದ ತ್ರಿಕಟು ಸಂಯೋಜನೆಯ ಪ್ರಮುಖ ಪದಾರ್ಥ. Piperine ಜೀರ್ಣಕ್ರಿಯೆ ಮತ್ತು ಇತರ ಪೋಷಕಾಂಶಗಳ ಜೈವಲಭ್ಯತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ ಹಾಗೂ ಸೈನಸ್ ಶೀತವನ್ನು ನಿವಾರಿಸುತ್ತದೆ ಎಂದು ಮೂಲ ದಾಖಲೆಯಲ್ಲಿ ಹೇಳಲಾಗಿದೆ; ಇದನ್ನು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯೆಂದು ಪರಿಗಣಿಸಬಾರದು.",
+        "toxicity_or_safety_note": "ಸಾಮಾನ್ಯ ಅಡುಗೆ ಪ್ರಮಾಣದಲ್ಲಿ ಸುರಕ್ಷಿತ. ಅತಿಯಾಗಿ ಸೇವಿಸಿದರೆ ಹೊಟ್ಟೆಯ ಒಳಪದರಕ್ಕೆ ಕಿರಿಕಿರಿ ಮತ್ತು ಎದೆಯುರಿ ಉಂಟಾಗಬಹುದು. ಕೆಲವು ಔಷಧಿಗಳು ಯಕೃತ್ತಿನಲ್ಲಿ ಹೀರಿಕೊಳ್ಳುವ ರೀತಿಗೆ ಪರಿಣಾಮ ಬೀರುವ ಸಾಧ್ಯತೆ ಇದೆ."
+      }
+    }
   },
   "Tulasi": {
     "common_name": "Holy Basil / Tulsi",
@@ -195,7 +555,114 @@
     "description": "A sacred erect, much-branched subshrub with scented green or purple leaves, hairy stems, and small purple-tinged blossoms arranged in elongated racemes.",
     "medicinal_use": "Revered as 'The Incomparable One' and premier adaptogen in Ayurveda. Consumed as tea to boost respiratory immunity, alleviate coughs and colds, relieve psychological stress, and balance vata/kapha.",
     "toxicity_or_safety_note": "Extremely well tolerated in traditional food and tea use. May have mild anti-fertility and blood-thinning effects in very large concentrated extract doses.",
-    "image_reference": "Mini_dataset/Tulasi"
+    "image_reference": "Mini_dataset/Tulasi",
+    "translations": {
+      "en": {
+        "common_name": "Holy Basil / Tulsi",
+        "scientific_name": "Ocimum tenuiflorum / Ocimum sanctum",
+        "category": "medicinal",
+        "description": "A sacred erect, much-branched subshrub with scented green or purple leaves, hairy stems, and small purple-tinged blossoms arranged in elongated racemes.",
+        "medicinal_use": "Revered as 'The Incomparable One' and premier adaptogen in Ayurveda. Consumed as tea to boost respiratory immunity, alleviate coughs and colds, relieve psychological stress, and balance vata/kapha.",
+        "toxicity_or_safety_note": "Extremely well tolerated in traditional food and tea use. May have mild anti-fertility and blood-thinning effects in very large concentrated extract doses."
+      },
+      "kn": {
+        "common_name": "ಪವಿತ್ರ ತುಳಸಿ / ತುಳಸಿ",
+        "scientific_name": "Ocimum tenuiflorum / Ocimum sanctum",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಪವಿತ್ರವೆಂದು ಪರಿಗಣಿಸಲ್ಪಡುವ, ನೇರವಾಗಿ ಬೆಳೆಯುವ, ಹಲವು ಕೊಂಬೆಗಳಿರುವ ಸಣ್ಣ ಪೊದೆಸಸ್ಯ. ಸುಗಂಧದ ಹಸಿರು ಅಥವಾ ನೇರಳೆ ಎಲೆಗಳು, ರೋಮಯುಕ್ತ ಕಾಂಡಗಳು ಮತ್ತು ಉದ್ದನೆಯ ಹೂಗೊಂಚಲುಗಳಲ್ಲಿ ನೇರಳೆ ಛಾಯೆಯ ಸಣ್ಣ ಹೂಗಳಿವೆ.",
+        "medicinal_use": "‘ಅತುಲ್ಯ’ ಎಂದು ಗೌರವಿಸಲ್ಪಟ್ಟು ಆಯುರ್ವೇದದಲ್ಲಿ ಪ್ರಮುಖ ಅಡಾಪ್ಟೋಜನ್ ಎಂದು ಪರಿಗಣಿಸಲಾಗಿದೆ. ಉಸಿರಾಟದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯನ್ನು ಹೆಚ್ಚಿಸಲು, ಕೆಮ್ಮು-ಶೀತಕ್ಕೆ, ಮಾನಸಿಕ ಒತ್ತಡಕ್ಕೆ ಮತ್ತು ವಾತ/ಕಫ ಸಮತೋಲನಕ್ಕೆ ಚಹಾವಾಗಿ ಪಾರಂಪರಿಕವಾಗಿ ಸೇವಿಸುವ ಉಲ್ಲೇಖವಿದೆ. ಇವು ಪಾರಂಪರಿಕ ನಂಬಿಕೆ/ಬಳಕೆಗಳು; ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯಲ್ಲ.",
+        "toxicity_or_safety_note": "ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರ ಮತ್ತು ಚಹಾ ಬಳಕೆಯಲ್ಲಿ ಚೆನ್ನಾಗಿ ಸಹನೀಯವೆಂದು ದಾಖಲಿಸಲಾಗಿದೆ. ಬಹಳ ಸಾಂದ್ರ ಸಾರಗಳ ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ಫಲವತ್ತತೆ ಮತ್ತು ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟುವಿಕೆಗೆ ಸೌಮ್ಯ ಪರಿಣಾಮ ಉಂಟಾಗಬಹುದು ಎಂದು ಈ ದಾಖಲೆಯಲ್ಲಿ ಎಚ್ಚರಿಸಲಾಗಿದೆ."
+      }
+    }
+  },
+  "Krishna_Tulasi": {
+    "common_name": "Krishna Tulasi (Krishna Tulsi / Shyam Tulsi)",
+    "scientific_name": "Ocimum tenuiflorum L. (accepted name; Ocimum sanctum L. is a synonym)",
+    "family": "Lamiaceae",
+    "category": "medicinal",
+    "description": "Krishna or Shyam Tulasi is the purple-leaved type of Ocimum tenuiflorum, distinct in appearance from the usually green-leaved Rama Tulasi. It is an aromatic, erect, branched herb or subshrub. Its leaves grow in opposite pairs and are broadly elliptical to ovate, softly hairy, and toothed at the margins. Krishna Tulasi commonly has purple to reddish-purple pigmentation on the leaves and stems; the amount of purple can vary.",
+    "leaf_characteristics": "Leaves grow in opposite pairs; they are broadly elliptical to ovate, softly hairy and toothed at the margins. Purple to reddish-purple pigmentation is common, though its amount can vary.",
+    "medicinal_use": "Traditional use, not a proven treatment: Tulasi leaves are used in Ayurvedic practice. A Singapore NParks species account describes leaf tea as a traditional use for colds, cough and congestion, while noting that some traditional therapeutic effects are not scientifically verified. These species-level traditional uses do not establish a Krishna-specific clinical benefit or efficacy.",
+    "cultivation": "The species account recommends full sun and moderate watering, with moist but well-drained soil. It also lists container planting as suitable. These are general Ocimum tenuiflorum cultivation notes, not a guaranteed recipe for every local climate.",
+    "toxicity_or_safety_note": "Safety evidence for medicinal holy-basil products is limited and product preparations vary. Merck Manual notes possible nausea or diarrhea, advises people who are pregnant or trying to conceive to avoid medicinal use because of reproductive effects observed in animal studies, and notes possible increased bleeding risk with anticoagulant or antiplatelet medicines. Ask a qualified clinician before medicinal use, especially with medicines, pregnancy, or surgery. Do not consume or apply a plant based only on an AI prediction.",
+    "translations": {
+      "en": {
+        "common_name": "Krishna Tulasi (Krishna Tulsi / Shyam Tulsi)",
+        "scientific_name": "Ocimum tenuiflorum L. (accepted name; Ocimum sanctum L. is a synonym)",
+        "family": "Lamiaceae",
+        "category": "medicinal",
+        "description": "Krishna or Shyam Tulasi is the purple-leaved type of Ocimum tenuiflorum, distinct in appearance from the usually green-leaved Rama Tulasi. It is an aromatic, erect, branched herb or subshrub. Its leaves grow in opposite pairs and are broadly elliptical to ovate, softly hairy, and toothed at the margins. Krishna Tulasi commonly has purple to reddish-purple pigmentation on the leaves and stems; the amount of purple can vary.",
+        "leaf_characteristics": "Leaves grow in opposite pairs; they are broadly elliptical to ovate, softly hairy and toothed at the margins. Purple to reddish-purple pigmentation is common, though its amount can vary.",
+        "medicinal_use": "Traditional use, not a proven treatment: Tulasi leaves are used in Ayurvedic practice. A Singapore NParks species account describes leaf tea as a traditional use for colds, cough and congestion, while noting that some traditional therapeutic effects are not scientifically verified. These species-level traditional uses do not establish a Krishna-specific clinical benefit or efficacy.",
+        "cultivation": "The species account recommends full sun and moderate watering, with moist but well-drained soil. It also lists container planting as suitable. These are general Ocimum tenuiflorum cultivation notes, not a guaranteed recipe for every local climate.",
+        "toxicity_or_safety_note": "Safety evidence for medicinal holy-basil products is limited and product preparations vary. Merck Manual notes possible nausea or diarrhea, advises people who are pregnant or trying to conceive to avoid medicinal use because of reproductive effects observed in animal studies, and notes possible increased bleeding risk with anticoagulant or antiplatelet medicines. Ask a qualified clinician before medicinal use, especially with medicines, pregnancy, or surgery. Do not consume or apply a plant based only on an AI prediction.",
+        "sources": [
+          {
+            "name": "Kew Science, Plants of the World Online — accepted name, synonym and family",
+            "url": "https://powo.science.kew.org/taxon/453130-1"
+          },
+          {
+            "name": "Singapore NParks Flora & Fauna Web — species description, traditional use and cultivation",
+            "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2275"
+          },
+          {
+            "name": "The complete chloroplast genome of Ocimum tenuiflorum L. subtype Krishna Tulsi (peer-reviewed study) — Krishna and Rama foliage distinction",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8284814/"
+          },
+          {
+            "name": "Merck Manual Professional Edition — Holy Basil safety information",
+            "url": "https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/holy-basil?client=v"
+          }
+        ]
+      },
+      "kn": {
+        "common_name": "ಕೃಷ್ಣ ತುಳಸಿ (ಶ್ಯಾಮ ತುಳಸಿ)",
+        "scientific_name": "Ocimum tenuiflorum L. (accepted name; Ocimum sanctum L. is a synonym)",
+        "family": "Lamiaceae",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಕೃಷ್ಣ ಅಥವಾ ಶ್ಯಾಮ ತುಳಸಿ, ಸಾಮಾನ್ಯವಾಗಿ ಹಸಿರು ಎಲೆಗಳಿರುವ ರಾಮ ತುಳಸಿಯಿಂದ ಬಣ್ಣದಲ್ಲಿ ಭಿನ್ನವಾಗಿರುವ Ocimum tenuiflorum ಪ್ರಭೇದದ ವಿಧವಾಗಿದೆ. ಇದು ಸುಗಂಧವುಳ್ಳ, ನೇರವಾಗಿ ಬೆಳೆಯುವ, ಹಲವು ಕೊಂಬೆಗಳಿರುವ ಮೂಲಿಕೆ ಅಥವಾ ಸಣ್ಣ ಪೊದೆಸಸ್ಯ. ಎಲೆಗಳು ಎದುರು ಎದುರಾಗಿ ಜೋಡಿಯಾಗಿ ಬೆಳೆಯುತ್ತವೆ; ಅವು ಅಗಲ ಅಂಡಾಕಾರದಿಂದ ದೀರ್ಘವೃತ್ತಾಕಾರದವರೆಗೆ ಇರಬಹುದು, ಮೃದುವಾದ ರೋಮಗಳಿರುತ್ತವೆ ಮತ್ತು ಅಂಚುಗಳು ದಂತುರವಾಗಿರುತ್ತವೆ. ಎಲೆಗಳು ಮತ್ತು ಕಾಂಡಗಳಲ್ಲಿ ನೇರಳೆ ಅಥವಾ ಕೆಂಪು ಮಿಶ್ರಿತ ನೇರಳೆ ಬಣ್ಣ ಸಾಮಾನ್ಯವಾಗಿದ್ದು, ಅದರ ತೀವ್ರತೆ ಬದಲಾಗಬಹುದು.",
+        "leaf_characteristics": "ಎಲೆಗಳು ಎದುರು ಎದುರಾಗಿ ಜೋಡಿಯಾಗಿ ಬೆಳೆಯುತ್ತವೆ. ಅವು ಅಗಲ ಅಂಡಾಕಾರದಿಂದ ದೀರ್ಘವೃತ್ತಾಕಾರದವರೆಗೆ, ಮೃದುವಾದ ರೋಮಗಳಿಂದ ಕೂಡಿದ್ದು, ದಂತುರ ಅಂಚುಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ. ನೇರಳೆ ಅಥವಾ ಕೆಂಪು ಮಿಶ್ರಿತ ನೇರಳೆ ಬಣ್ಣ ಸಾಮಾನ್ಯವಾದರೂ ಅದರ ತೀವ್ರತೆ ಬದಲಾಗಬಹುದು.",
+        "medicinal_use": "ಪಾರಂಪರಿಕ ಬಳಕೆ ಮಾತ್ರ; ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆಯಲ್ಲ: ಆಯುರ್ವೇದ ಪದ್ಧತಿಯಲ್ಲಿ ತುಳಸಿ ಎಲೆಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ. Singapore NParks‌ನ ಪ್ರಭೇದ ವಿವರಣೆಯಲ್ಲಿ ಎಲೆಗಳ ಚಹಾವನ್ನು ಶೀತ, ಕೆಮ್ಮು ಮತ್ತು ಮೂಗಿನ ಕಟ್ಟುವಿಕೆಗೆ ಪಾರಂಪರಿಕವಾಗಿ ಬಳಸುವ ಉಲ್ಲೇಖವಿದೆ; ಕೆಲವು ಪಾರಂಪರಿಕ ಚಿಕಿತ್ಸಾ ಪರಿಣಾಮಗಳಿಗೆ ವೈಜ್ಞಾನಿಕ ದೃಢೀಕರಣ ಇಲ್ಲವೆಂದೂ ಅದು ಸೂಚಿಸುತ್ತದೆ. ಈ ಪ್ರಭೇದ ಮಟ್ಟದ ಪಾರಂಪರಿಕ ಉಲ್ಲೇಖಗಳು ಕೃಷ್ಣ ತುಳಸಿಗೆ ವಿಶಿಷ್ಟವಾದ ವೈದ್ಯಕೀಯ ಪ್ರಯೋಜನ ಅಥವಾ ಪರಿಣಾಮಕಾರಿತ್ವವನ್ನು ಸಾಬೀತುಪಡಿಸುವುದಿಲ್ಲ.",
+        "cultivation": "ಪ್ರಭೇದದ ಸಾಮಾನ್ಯ ಬೆಳೆಸುವ ಸೂಚನೆಗಳ ಪ್ರಕಾರ ಸಾಕಷ್ಟು ಸೂರ್ಯಬೆಳಕು ಮತ್ತು ಮಿತವಾದ ನೀರು ಒದಗಿಸಿ; ಮಣ್ಣು ತೇವಾಂಶ ಹೊಂದಿದ್ದರೂ ನೀರು ಸರಿಯಾಗಿ ಹರಿದುಹೋಗುವಂತಿರಲಿ. ಕುಂಡದಲ್ಲಿಯೂ ಬೆಳೆಸಬಹುದು. ಇವು Ocimum tenuiflorum ಪ್ರಭೇದಕ್ಕೆ ಸಾಮಾನ್ಯ ಸೂಚನೆಗಳು; ಎಲ್ಲ ಸ್ಥಳೀಯ ಹವಾಮಾನಗಳಿಗೂ ಒಂದೇ ರೀತಿಯಾಗಿ ಅನ್ವಯಿಸುತ್ತವೆ ಎಂಬ ಖಾತರಿ ಇಲ್ಲ.",
+        "toxicity_or_safety_note": "ಔಷಧೀಯ ಪವಿತ್ರ ತುಳಸಿ ಉತ್ಪನ್ನಗಳ ಸುರಕ್ಷತೆ ಕುರಿತು ಸಾಕ್ಷ್ಯ ಸೀಮಿತವಾಗಿದೆ ಮತ್ತು ಉತ್ಪನ್ನಗಳ ತಯಾರಿಕೆ ಬದಲಾಗುತ್ತದೆ. Merck Manual ಪ್ರಕಾರ ವಾಕರಿಕೆ ಅಥವಾ ಅತಿಸಾರ ಉಂಟಾಗಬಹುದು. ಗರ್ಭಿಣಿಯರು ಅಥವಾ ಗರ್ಭಧಾರಣೆಗೆ ಪ್ರಯತ್ನಿಸುತ್ತಿರುವವರು ಔಷಧೀಯ ಬಳಕೆಯನ್ನು ತಪ್ಪಿಸಬೇಕು ಎಂದು ಅದು ಸೂಚಿಸುತ್ತದೆ; ಈ ಎಚ್ಚರಿಕೆ ಪ್ರಾಣಿಗಳಲ್ಲಿ ಕಂಡ ಸಂತಾನೋತ್ಪತ್ತಿ ಸಂಬಂಧಿತ ಪರಿಣಾಮಗಳನ್ನು ಆಧರಿಸಿದೆ. ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟುವಿಕೆಯನ್ನು ತಡೆಯುವ ಔಷಧಿಗಳೊಂದಿಗೆ ರಕ್ತಸ್ರಾವದ ಅಪಾಯ ಹೆಚ್ಚಾಗುವ ಸಾಧ್ಯತೆಯೂ ಇದೆ. ಔಷಧೀಯ ಬಳಕೆಗೆ ಮೊದಲು, ವಿಶೇಷವಾಗಿ ಔಷಧಿ ಸೇವನೆ, ಗರ್ಭಧಾರಣೆ ಅಥವಾ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಯ ಸಂದರ್ಭಗಳಲ್ಲಿ, ಅರ್ಹ ಆರೋಗ್ಯ ವೃತ್ತಿಪರರನ್ನು ಸಂಪರ್ಕಿಸಿ. AI ಊಹೆಯೊಂದರ ಆಧಾರದ ಮೇಲೆ ಸಸ್ಯವನ್ನು ಸೇವಿಸಬೇಡಿ ಅಥವಾ ದೇಹಕ್ಕೆ ಹಚ್ಚಬೇಡಿ.",
+        "sources": [
+          {
+            "name": "Kew Science, Plants of the World Online — accepted name, synonym and family",
+            "url": "https://powo.science.kew.org/taxon/453130-1"
+          },
+          {
+            "name": "Singapore NParks Flora & Fauna Web — species description, traditional use and cultivation",
+            "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2275"
+          },
+          {
+            "name": "The complete chloroplast genome of Ocimum tenuiflorum L. subtype Krishna Tulsi (peer-reviewed study) — Krishna and Rama foliage distinction",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8284814/"
+          },
+          {
+            "name": "Merck Manual Professional Edition — Holy Basil safety information",
+            "url": "https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/holy-basil?client=v"
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "name": "Kew Science, Plants of the World Online — accepted name, synonym and family",
+        "url": "https://powo.science.kew.org/taxon/453130-1"
+      },
+      {
+        "name": "Singapore NParks Flora & Fauna Web — species description, traditional use and cultivation",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2275"
+      },
+      {
+        "name": "The complete chloroplast genome of Ocimum tenuiflorum L. subtype Krishna Tulsi (peer-reviewed study) — Krishna and Rama foliage distinction",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8284814/"
+      },
+      {
+        "name": "Merck Manual Professional Edition — Holy Basil safety information",
+        "url": "https://www.merckmanuals.com/professional/special-subjects/dietary-supplements/holy-basil?client=v"
+      }
+    ]
   },
   "Turmeric": {
     "common_name": "Turmeric / Haldi / Haridra",
@@ -204,7 +671,25 @@
     "description": "A rhizomatous herbaceous perennial plant of the ginger family (Zingiberaceae) with large lanceolate leaves and intensely bright yellow-orange underground rhizomes.",
     "medicinal_use": "Famous for its active compound curcumin. Extensively documented in Ayurveda as a premier anti-inflammatory, potent antimicrobial, wound-healing agent, and blood purifier.",
     "toxicity_or_safety_note": "Exceptionally safe as a culinary spice. Therapeutic high-dose curcumin supplements may interact with anticoagulant drugs and gallstone conditions.",
-    "image_reference": "Mini_dataset/Turmeric"
+    "image_reference": "Mini_dataset/Turmeric",
+    "translations": {
+      "en": {
+        "common_name": "Turmeric / Haldi / Haridra",
+        "scientific_name": "Curcuma longa",
+        "category": "crop",
+        "description": "A rhizomatous herbaceous perennial plant of the ginger family (Zingiberaceae) with large lanceolate leaves and intensely bright yellow-orange underground rhizomes.",
+        "medicinal_use": "Famous for its active compound curcumin. Extensively documented in Ayurveda as a premier anti-inflammatory, potent antimicrobial, wound-healing agent, and blood purifier.",
+        "toxicity_or_safety_note": "Exceptionally safe as a culinary spice. Therapeutic high-dose curcumin supplements may interact with anticoagulant drugs and gallstone conditions."
+      },
+      "kn": {
+        "common_name": "ಅರಿಶಿನ / ಹಲದಿ / ಹರಿದ್ರಾ",
+        "scientific_name": "Curcuma longa",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "Zingiberaceae (ಶುಂಠಿ) ಕುಟುಂಬದ ಬೇರುಕಾಂಡ ಹೊಂದಿರುವ ಬಹುವಾರ್ಷಿಕ ಮೂಲಿಕೆ. ದೊಡ್ಡ ಭಲ್ಲೆಯಾಕಾರದ ಎಲೆಗಳು ಮತ್ತು ನೆಲದಡಿ ತೀವ್ರ ಹಳದಿ-ಕಿತ್ತಳೆ ಬಣ್ಣದ ಬೇರುಕಾಂಡಗಳನ್ನು ಹೊಂದಿದೆ.",
+        "medicinal_use": "Curcumin ಎಂಬ ಸಕ್ರಿಯ ಸಂಯುಕ್ತಕ್ಕೆ ಪ್ರಸಿದ್ಧ. ಆಯುರ್ವೇದದಲ್ಲಿ ಉರಿಯೂತ, ಸೂಕ್ಷ್ಮಜೀವಿಗಳು, ಗಾಯದ ಆರೈಕೆ ಮತ್ತು ‘ರಕ್ತಶುದ್ಧಿ’ಗೆ ಸಂಬಂಧಿಸಿದ ಪಾರಂಪರಿಕ ಬಳಕೆಗಳಿವೆ. ಇವು ಪಾರಂಪರಿಕ ವಿವರಣೆಗಳು; ಎಲ್ಲ ಉದ್ದೇಶಗಳಿಗೂ ವೈದ್ಯಕೀಯ ಪರಿಣಾಮ ಸಾಬೀತಾಗಿದೆ ಎಂದಲ್ಲ.",
+        "toxicity_or_safety_note": "ಅಡುಗೆಯ ಮಸಾಲೆಯಾಗಿ ಬಳಸುವ ಪ್ರಮಾಣದಲ್ಲಿ ಸುರಕ್ಷಿತವೆಂದು ದಾಖಲಿಸಲಾಗಿದೆ. ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ curcumin ಪೂರಕಗಳು ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟುವಿಕೆ ತಡೆಯುವ ಔಷಧಿಗಳು ಮತ್ತು ಪಿತ್ತಕಲ್ಲಿನ ಸ್ಥಿತಿಗಳೊಂದಿಗೆ ಪರಸ್ಪರ ಕ್ರಿಯೆ ಉಂಟುಮಾಡಬಹುದು."
+      }
+    }
   },
   "crop": {
     "common_name": "General Agricultural Crop Specimen",
@@ -213,7 +698,25 @@
     "description": "Baseline category representing agricultural cultivated crop foliage and garden produce within the classification model.",
     "medicinal_use": "Primarily cultivated for dietary sustenance, food production, and agricultural yield rather than focused therapeutic herbal pharmacology.",
     "toxicity_or_safety_note": "Standard agricultural handling applies. Ensure proper washing to remove soil residues or potential agricultural sprays prior to handling or consumption.",
-    "image_reference": "Mini_dataset/crop"
+    "image_reference": "Mini_dataset/crop",
+    "translations": {
+      "en": {
+        "common_name": "General Agricultural Crop Specimen",
+        "scientific_name": "Plantae (Cultivar / Mixed Agricultural)",
+        "category": "crop",
+        "description": "Baseline category representing agricultural cultivated crop foliage and garden produce within the classification model.",
+        "medicinal_use": "Primarily cultivated for dietary sustenance, food production, and agricultural yield rather than focused therapeutic herbal pharmacology.",
+        "toxicity_or_safety_note": "Standard agricultural handling applies. Ensure proper washing to remove soil residues or potential agricultural sprays prior to handling or consumption."
+      },
+      "kn": {
+        "common_name": "ಸಾಮಾನ್ಯ ಕೃಷಿ ಬೆಳೆ ಮಾದರಿ",
+        "scientific_name": "Plantae (Cultivar / Mixed Agricultural)",
+        "category": "ಬೆಳೆ ಸಸ್ಯ",
+        "description": "ಈ ವರ್ಗವು PlantID ವರ್ಗೀಕರಣದಲ್ಲಿರುವ ಕೃಷಿ ಬೆಳೆಗಳ ಎಲೆಗಳು ಮತ್ತು ತೋಟದ ಉತ್ಪನ್ನಗಳನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಸಾಮಾನ್ಯ ವರ್ಗವಾಗಿದೆ.",
+        "medicinal_use": "ಮುಖ್ಯವಾಗಿ ಆಹಾರ, ಆಹಾರ ಉತ್ಪಾದನೆ ಮತ್ತು ಕೃಷಿ ಇಳುವರಿಗಾಗಿ ಬೆಳೆಸಲಾಗುತ್ತದೆ; ನಿರ್ದಿಷ್ಟ ಔಷಧೀಯ ಗಿಡಮೂಲಿಕೆ ಬಳಕೆಯನ್ನು ಸೂಚಿಸುವುದಿಲ್ಲ.",
+        "toxicity_or_safety_note": "ಸಾಮಾನ್ಯ ಕೃಷಿ ನಿರ್ವಹಣಾ ಮುನ್ನೆಚ್ಚರಿಕೆಗಳನ್ನು ಪಾಲಿಸಿ. ಮಣ್ಣು ಮತ್ತು ಸಾಧ್ಯವಾದ ಕೃಷಿ ಸಿಂಪಡಣೆಗಳ ಅವಶೇಷಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಸೇವನೆ ಅಥವಾ ಬಳಕೆಗೆ ಮೊದಲು ಚೆನ್ನಾಗಿ ತೊಳೆಯಿರಿ."
+      }
+    }
   },
   "kamakasturi": {
     "common_name": "Sweet Basil / Sabja / Kamakasturi",
@@ -222,7 +725,25 @@
     "description": "An aromatic annual herb with broad, bright green silken leaves and fragrant white-purple flowers. Cultivated for culinary leaves and gelatinous mucilaginous black seeds ('Sabja').",
     "medicinal_use": "In Ayurveda and traditional Unani medicine, the seeds are soaked in water to create cooling summer beverages that soothe stomach acidity, relieve constipation, and reduce body heat.",
     "toxicity_or_safety_note": "Safe for dietary and beverage use. When consuming dry seeds, always soak thoroughly in water first, as unsoaked seeds can swell and cause a choking hazard in dry form.",
-    "image_reference": "Mini_dataset/kamakasturi"
+    "image_reference": "Mini_dataset/kamakasturi",
+    "translations": {
+      "en": {
+        "common_name": "Sweet Basil / Sabja / Kamakasturi",
+        "scientific_name": "Ocimum basilicum",
+        "category": "medicinal",
+        "description": "An aromatic annual herb with broad, bright green silken leaves and fragrant white-purple flowers. Cultivated for culinary leaves and gelatinous mucilaginous black seeds ('Sabja').",
+        "medicinal_use": "In Ayurveda and traditional Unani medicine, the seeds are soaked in water to create cooling summer beverages that soothe stomach acidity, relieve constipation, and reduce body heat.",
+        "toxicity_or_safety_note": "Safe for dietary and beverage use. When consuming dry seeds, always soak thoroughly in water first, as unsoaked seeds can swell and cause a choking hazard in dry form."
+      },
+      "kn": {
+        "common_name": "ಸಿಹಿ ತುಳಸಿ / ಸಬ್ಜಾ / ಕಾಮಕಸ್ತೂರಿ",
+        "scientific_name": "Ocimum basilicum",
+        "category": "ಔಷಧೀಯ ಸಸ್ಯ",
+        "description": "ಸುಗಂಧವುಳ್ಳ ವಾರ್ಷಿಕ ಮೂಲಿಕೆ. ಅಗಲವಾದ ಹೊಳೆಯುವ ಹಸಿರು ಎಲೆಗಳು ಮತ್ತು ಸುಗಂಧದ ಬಿಳಿ-ನೇರಳೆ ಹೂಗಳಿವೆ. ಅಡುಗೆಗೆ ಎಲೆಗಳನ್ನು ಮತ್ತು ನೀರಿನಲ್ಲಿ ನೆನೆಸಿದಾಗ ಲೋಳೆಯಾಗುವ ಕಪ್ಪು ಬೀಜಗಳನ್ನು (‘ಸಬ್ಜಾ’) ಪಡೆಯಲು ಬೆಳೆಸಲಾಗುತ್ತದೆ.",
+        "medicinal_use": "ಆಯುರ್ವೇದ ಮತ್ತು ಯುನಾನಿ ಪಾರಂಪರಿಕ ಪದ್ಧತಿಗಳಲ್ಲಿ ಬೀಜಗಳನ್ನು ನೀರಿನಲ್ಲಿ ನೆನೆಸಿ ಬೇಸಿಗೆಯ ತಂಪು ಪಾನೀಯ ತಯಾರಿಸುತ್ತಾರೆ. ಹೊಟ್ಟೆಯ ಆಮ್ಲತೆ, ಮಲಬದ್ಧತೆ ಮತ್ತು ದೇಹದ ಉಷ್ಣತೆ ಕಡಿಮೆ ಮಾಡಲು ಬಳಸುವ ಪಾರಂಪರಿಕ ಉಲ್ಲೇಖವಿದೆ; ಇದು ಸಾಬೀತಾದ ಚಿಕಿತ್ಸೆ ಅಲ್ಲ.",
+        "toxicity_or_safety_note": "ಆಹಾರ ಮತ್ತು ಪಾನೀಯಗಳಲ್ಲಿ ಬಳಸಲು ಸುರಕ್ಷಿತವೆಂದು ಹೇಳಲಾಗಿದೆ. ಒಣ ಬೀಜಗಳು ನೀರಿನಲ್ಲಿ ಉಬ್ಬುತ್ತವೆ; ಸೇವಿಸುವ ಮೊದಲು ಚೆನ್ನಾಗಿ ನೆನೆಸಬೇಕು. ಒಣ ಬೀಜಗಳನ್ನು ಹಾಗೆಯೇ ನುಂಗುವುದರಿಂದ ಉಸಿರುಗಟ್ಟುವ ಅಪಾಯವಿದೆ."
+      }
+    }
   },
   "weed": {
     "common_name": "General Weed Specimen",
@@ -231,6 +752,24 @@
     "description": "Baseline category representing wild, invasive, or non-crop opportunistic herbaceous vegetation growing in competition with garden crops.",
     "medicinal_use": "Not specifically indicated for medicinal applications under generic classification without definitive single-species botanical verification.",
     "toxicity_or_safety_note": "CAUTION: Wild uncultivated weeds can include contact dermatitis agents or toxic lookalikes. Do not consume, touch sap, or ingest any unidentified wild plant without expert botanical validation.",
-    "image_reference": "Mini_dataset/weed"
+    "image_reference": "Mini_dataset/weed",
+    "translations": {
+      "en": {
+        "common_name": "General Weed Specimen",
+        "scientific_name": "Plantae (Uncultivated / Wild Herbaceous)",
+        "category": "weed",
+        "description": "Baseline category representing wild, invasive, or non-crop opportunistic herbaceous vegetation growing in competition with garden crops.",
+        "medicinal_use": "Not specifically indicated for medicinal applications under generic classification without definitive single-species botanical verification.",
+        "toxicity_or_safety_note": "CAUTION: Wild uncultivated weeds can include contact dermatitis agents or toxic lookalikes. Do not consume, touch sap, or ingest any unidentified wild plant without expert botanical validation."
+      },
+      "kn": {
+        "common_name": "ಸಾಮಾನ್ಯ ಕಳೆ ಸಸ್ಯ ಮಾದರಿ",
+        "scientific_name": "Plantae (Uncultivated / Wild Herbaceous)",
+        "category": "ಕಳೆ ಸಸ್ಯ",
+        "description": "ಈ ವರ್ಗವು PlantID ವರ್ಗೀಕರಣದಲ್ಲಿರುವ ಬೆಳೆಗಳಿಗೆ ಸ್ಪರ್ಧೆಯಾಗಿ ಬೆಳೆಯುವ ಕಾಡು, ಆಕ್ರಮಣಕಾರಿ ಅಥವಾ ಬೆಳೆಸದೇ ಬೆಳೆಯುವ ಮೂಲಿಕೆಯ ಸಸ್ಯಗಳನ್ನು ಪ್ರತಿನಿಧಿಸುವ ಸಾಮಾನ್ಯ ವರ್ಗವಾಗಿದೆ.",
+        "medicinal_use": "ಒಂದು ನಿರ್ದಿಷ್ಟ ಸಸ್ಯ ಪ್ರಭೇದವನ್ನು ಖಚಿತವಾಗಿ ಗುರುತಿಸದಿದ್ದರೆ, ಈ ಸಾಮಾನ್ಯ ವರ್ಗಕ್ಕೆ ನಿರ್ದಿಷ್ಟ ಔಷಧೀಯ ಬಳಕೆಯನ್ನು ಸೂಚಿಸಲಾಗಿಲ್ಲ.",
+        "toxicity_or_safety_note": "ಎಚ್ಚರಿಕೆ: ಕಾಡಿನಲ್ಲಿ ಬೆಳೆದ ಕಳೆಗಳಲ್ಲಿ ಚರ್ಮದ ಉರಿಯೂತ ಉಂಟುಮಾಡುವ ಸಸ್ಯಗಳು ಅಥವಾ ವಿಷಕಾರಿ ಹೋಲಿಕೆಯ ಸಸ್ಯಗಳು ಇರಬಹುದು. ಸಸ್ಯಶಾಸ್ತ್ರೀಯ ತಜ್ಞರಿಂದ ಗುರುತು ದೃಢಪಡಿಸದೆ ಯಾವುದೇ ಗುರುತಿಸಲಾಗದ ಕಾಡು ಸಸ್ಯವನ್ನು ಸೇವಿಸಬೇಡಿ, ಮುಟ್ಟಬೇಡಿ ಅಥವಾ ಒಳಗೆ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ."
+      }
+    }
   }
 }

@@ -28,3 +28,5 @@ models/**/plots/
 models/**/predictions*.csv
 models/**/classification_report.csv
 models/**/confusion_matrix.csv
+
+.venv-cloud-test/

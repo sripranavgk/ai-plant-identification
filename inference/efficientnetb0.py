@@ -98,7 +98,7 @@ def predict_image(
     _, input_tensor = prepare_image(image)
     with torch.inference_mode():
         logits = model(input_tensor)
-        if logits.ndim != 2 or logits.shape[1] != len(class_names):
+        if logits.ndim != 2 or logits.shape != (1, len(class_names)):
             raise ValueError("EfficientNetB0 output does not match the 26-class mapping.")
         scores = torch.softmax(logits, dim=1)[0].cpu().numpy()
 

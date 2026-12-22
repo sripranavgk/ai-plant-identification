@@ -94,8 +94,8 @@ def get_plant_details(
     if key in plant_db:
         return plant_db[key]
 
-    # Krishna_Tulasi is a current model class but is absent from the
-    # supplied plant_info.json. Do not incorrectly reuse the Coffee entry.
+    # Keep an explicit verification fallback for classes without a database
+    # entry; never borrow another plant's details.
     return {
         "common_name": class_name.replace("_", " "),
         "scientific_name": "Not yet verified",
@@ -110,6 +110,66 @@ def get_plant_details(
             "consume or apply this plant based on an AI prediction."
         ),
     }
+
+
+PLANT_TEXT = {
+    "en": {
+        "category": "Category", "family": "Family", "description": "Description",
+        "leaf": "Leaf characteristics", "traditional": "Traditional / informational use",
+        "cultivation": "Cultivation", "precautions": "Precautions / safety",
+        "sources": "Sources", "educational": "Educational information only. AI predictions are not definitive botanical identification or medical advice. Never consume or apply a plant based only on this result.",
+        "fallback": "Kannada information is not available for this plant. The existing English information is shown below.",
+        "pending": "Plant information for this class is pending verification.",
+        "guide_title": "🌱 Plant Information", "guide_intro": "Browse the plant information currently available in the PlantID database. Information is educational and should not be treated as medical advice.",
+        "prediction": "Prediction result", "scientific": "Scientific name", "plant_info": "Plant information",
+        "model_score": "Model score", "top_scores": "Top model scores",
+    },
+    "kn": {
+        "category": "ವರ್ಗ", "family": "ಕುಟುಂಬ", "description": "ವಿವರಣೆ",
+        "leaf": "ಎಲೆಗಳ ಲಕ್ಷಣಗಳು", "traditional": "ಪಾರಂಪರಿಕ / ಮಾಹಿತಿ ಬಳಕೆ",
+        "cultivation": "ಬೆಳೆಸುವ ವಿಧಾನ", "precautions": "ಮುನ್ನೆಚ್ಚರಿಕೆ / ಸುರಕ್ಷತೆ",
+        "sources": "ಮೂಲಗಳು", "educational": "ಇದು ಶೈಕ್ಷಣಿಕ ಮಾಹಿತಿಮಾತ್ರ. AI ಊಹೆ ಸಸ್ಯದ ಖಚಿತ ಸಸ್ಯಶಾಸ್ತ್ರೀಯ ಗುರುತಲ್ಲ ಮತ್ತು ವೈದ್ಯಕೀಯ ಸಲಹೆಯೂ ಅಲ್ಲ. ಈ ಫಲಿತಾಂಶವೊಂದರ ಆಧಾರದ ಮೇಲೆ ಸಸ್ಯವನ್ನು ಸೇವಿಸಬೇಡಿ ಅಥವಾ ದೇಹಕ್ಕೆ ಹಚ್ಚಬೇಡಿ.",
+        "fallback": "ಈ ಸಸ್ಯದ ಕನ್ನಡ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ. ಕೆಳಗೆ ಲಭ್ಯವಿರುವ ಇಂಗ್ಲಿಷ್ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸಲಾಗಿದೆ.",
+        "pending": "ಈ ವರ್ಗದ ಸಸ್ಯ ಮಾಹಿತಿ ಪರಿಶೀಲನೆ ಬಾಕಿಯಿದೆ.",
+        "guide_title": "🌱 ಸಸ್ಯ ಮಾಹಿತಿ", "guide_intro": "PlantID ದತ್ತಸಂಚಯದಲ್ಲಿರುವ ಸಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಇಲ್ಲಿ ವೀಕ್ಷಿಸಿ. ಈ ಮಾಹಿತಿ ಶೈಕ್ಷಣಿಕ ಉದ್ದೇಶಕ್ಕಷ್ಟೇ; ಇದನ್ನು ವೈದ್ಯಕೀಯ ಸಲಹೆಯಾಗಿ ಪರಿಗಣಿಸಬೇಡಿ.",
+        "prediction": "ಗುರುತಿಸುವಿಕೆ ಫಲಿತಾಂಶ", "scientific": "ಸಸ್ಯಶಾಸ್ತ್ರೀಯ ಹೆಸರು", "plant_info": "ಸಸ್ಯ ಮಾಹಿತಿ",
+        "model_score": "ಮಾದರಿಯ ಅಂಕ", "top_scores": "ಮಾದರಿಯ ಪ್ರಮುಖ ಅಂಕಗಳು",
+    },
+}
+
+
+def current_language() -> str:
+    return st.session_state.get("plantid_language", "en")
+
+
+def localized_plant_details(
+    class_name: str, plant_db: dict[str, dict[str, Any]], language: str | None = None
+) -> tuple[dict[str, Any], bool]:
+    """Return English-root details merged with available language overrides."""
+    language = language or current_language()
+    details = get_plant_details(class_name, plant_db)
+    if not isinstance(details, dict):
+        details = {}
+    translations = details.get("translations") or {}
+    if language == "en":
+        english = translations.get("en") or {}
+        return {**details, **english}, False
+
+    translated = translations.get(language)
+    if not isinstance(translated, dict):
+        return details, True
+
+    display = {**details, **translated}
+    display_fields = (
+        "common_name", "scientific_name", "family", "category", "description",
+        "leaf_characteristics", "medicinal_use", "cultivation",
+        "toxicity_or_safety_note", "sources",
+    )
+    has_fallback_fields = any(
+        details.get(field) is not None and translated.get(field) is None
+        for field in display_fields
+    )
+    return display, has_fallback_fields
 
 
 # ---------------------------------------------------------------------
@@ -285,35 +345,59 @@ def validate_uploaded_image(uploaded_file) -> tuple[Image.Image, bytes]:
 
 
 def show_plant_details(class_name: str, plant_db: dict[str, dict[str, Any]]):
-    details = get_plant_details(class_name, plant_db)
+    language = current_language()
+    text = PLANT_TEXT[language]
+    details, used_english_fallback = localized_plant_details(class_name, plant_db, language)
+
+    if used_english_fallback:
+        st.info(text["fallback"])
 
     st.subheader(details.get("common_name", class_name))
     st.caption(
-        f"Scientific name: {details.get('scientific_name', 'Not specified')}"
+        f"{text['scientific']}: {details.get('scientific_name', 'Not specified')}"
     )
 
     category = details.get("category", "Not specified")
-    st.markdown(f"**Category:** {str(category).replace('_', ' ').title()}")
+    st.markdown(f"**{text['category']}:** {str(category).replace('_', ' ').title()}")
+
+    family = details.get("family")
+    if family:
+        st.markdown(f"**{text['family']}:** {family}")
 
     description = details.get("description")
     if description:
-        st.markdown("**Description**")
+        st.markdown(f"**{text['description']}**")
         st.write(description)
+
+    leaf_characteristics = details.get("leaf_characteristics")
+    if leaf_characteristics:
+        st.markdown(f"**{text['leaf']}**")
+        st.write(leaf_characteristics)
+
+    cultivation = details.get("cultivation")
+    if cultivation:
+        st.markdown(f"**{text['cultivation']}**")
+        st.write(cultivation)
 
     traditional_use = details.get("medicinal_use")
     if traditional_use:
-        st.markdown("**Traditional / informational uses**")
+        st.markdown(f"**{text['traditional']}**")
         st.write(traditional_use)
 
     safety = details.get("toxicity_or_safety_note")
     if safety:
-        st.warning(f"Safety note: {safety}")
+        st.warning(f"{text['precautions']}: {safety}")
 
-    st.caption(
-        "Educational information only. AI predictions are not definitive "
-        "botanical identification or medical advice. Never consume or apply "
-        "a plant based only on this result."
-    )
+    sources = details.get("sources", [])
+    if sources:
+        st.markdown(f"**{text['sources']}**")
+        for source in sources:
+            name = source.get("name", "Source")
+            url = source.get("url")
+            if url:
+                st.markdown(f"- [{name}]({url})")
+
+    st.caption(text["educational"])
 
 
 def render_identification(class_names, plant_db):
@@ -383,7 +467,6 @@ def render_identification(class_names, plant_db):
             type=["jpg", "jpeg", "png", "webp"],
             key=f"plantid_upload_{input_version}",
             label_visibility="collapsed",
-            max_upload_size=10,
             help="JPG, JPEG, PNG or WEBP · up to 10 MB",
         )
     else:
@@ -413,7 +496,8 @@ def render_identification(class_names, plant_db):
     current_image = st.session_state.get("plantid_image_bytes")
     if current_image:
         if original is None:
-            original = Image.open(io.BytesIO(current_image)).convert("RGB")
+            with Image.open(io.BytesIO(current_image)) as image_file:
+                original = ImageOps.exif_transpose(image_file).convert("RGB")
         with st.container(border=True, key="upload_preview_panel"):
             preview_cols = st.columns([1.25, 0.75], vertical_alignment="center")
             with preview_cols[0]:
@@ -424,7 +508,7 @@ def render_identification(class_names, plant_db):
                 st.caption(f"{len(current_image) / (1024 * 1024):.2f} MB · JPG, JPEG, PNG or WEBP")
                 st.button("Clear image", key="clear_upload", on_click=clear_uploaded_image)
             with preview_cols[1]:
-                st.image(original, caption="Preview", width="stretch")
+                st.image(original, caption="Preview", use_container_width=True)
     elif not upload_error:
         st.caption("JPG, JPEG, PNG or WEBP · up to 10 MB")
 
@@ -433,7 +517,7 @@ def render_identification(class_names, plant_db):
         identify_clicked = st.button(
             "Identify Plant",
             type="primary",
-            width="stretch",
+            use_container_width=True,
             key="identify_button",
             disabled=current_image is None or upload_error is not None,
         )
@@ -446,23 +530,20 @@ def render_identification(class_names, plant_db):
                     yolo_model = load_yolo_model(
                         str(yolov8.CHECKPOINT_PATH), tuple(class_names)
                     )
-                    inference_image = Image.open(io.BytesIO(current_image))
                     predictions = yolov8.predict_image(
-                        inference_image, yolo_model, class_names, top_k=3
+                        original, yolo_model, class_names, top_k=3
                     )
                 elif selected_model == "EfficientNetB0":
                     efficientnet_model = load_efficientnet_model(
                         str(efficientnetb0.CHECKPOINT_PATH), tuple(class_names)
                     )
-                    inference_image = Image.open(io.BytesIO(current_image))
                     predictions = efficientnetb0.predict_image(
-                        inference_image, efficientnet_model, class_names, top_k=3
+                        original, efficientnet_model, class_names, top_k=3
                     )
                 else:
                     model = load_mobilenet_model(str(MODEL_PATH), tuple(class_names))
-                    inference_image = Image.open(io.BytesIO(current_image))
                     predictions = mobilenetv2.predict_image(
-                        inference_image, model, class_names, top_k=3
+                        original, model, class_names, top_k=3
                     )
             st.session_state["plantid_result"] = {
                 "predictions": predictions,
@@ -479,21 +560,28 @@ def render_identification(class_names, plant_db):
     result = st.session_state.get("plantid_result")
     if result and result.get("image_id") == st.session_state.get("plantid_image_id"):
         best = result["predictions"][0]
-        details = get_plant_details(best["class_name"], plant_db)
+        language = current_language()
+        text = PLANT_TEXT[language]
+        details, used_english_fallback = localized_plant_details(
+            best["class_name"], plant_db, language
+        )
         category = details.get("category")
         scientific_name = details.get("scientific_name")
         if scientific_name == "Not yet verified":
             scientific_name = None
 
-        st.markdown("### Analysis")
+        st.markdown("### ವಿಶ್ಲೇಷಣೆ" if language == "kn" else "### Analysis")
         with st.container(border=True, key="prediction_results"):
             left, right = st.columns([1.08, 0.92], gap="large", vertical_alignment="top")
             with left:
-                st.markdown('<div class="plantid-kicker">Prediction result</div>', unsafe_allow_html=True)
-                st.markdown(f"## {best['class_name'].replace('_', ' ')}")
+                st.markdown(
+                    f'<div class="plantid-kicker">{text["prediction"]}</div>',
+                    unsafe_allow_html=True,
+                )
+                st.markdown(f"## {details.get('common_name', best['class_name'].replace('_', ' '))}")
                 if scientific_name:
-                    st.caption(f"Scientific name · {scientific_name}")
-                st.metric("Model score", f"{best['score'] * 100:.2f}%")
+                    st.caption(f"{text['scientific']} · {scientific_name}")
+                st.metric(text["model_score"], f"{best['score'] * 100:.2f}%")
                 meta_cols = st.columns(2)
                 with meta_cols[0]:
                     if category and category != "Not specified":
@@ -505,47 +593,64 @@ def render_identification(class_names, plant_db):
                     st.warning("The model score is low. Seek botanical confirmation before relying on this identification.")
 
                 with st.container(border=True, key="plant_information_card"):
-                    st.markdown("🌿  **Plant information**")
+                    st.markdown(f"🌿  **{text['plant_info']}**")
                     common_name = details.get("common_name")
                     if common_name and details.get("scientific_name") != "Not yet verified":
                         st.write(common_name)
+                    if used_english_fallback:
+                        st.info(text["fallback"])
                     if details.get("scientific_name") == "Not yet verified":
-                        st.write("Plant information for this class is pending verification.")
+                        st.write(text["pending"])
                     else:
                         description = details.get("description")
                         if description:
+                            st.caption(text["description"])
                             st.write(description)
+                        if details.get("family"):
+                            st.caption(f"{text['family']} · {details['family']}")
+                        if details.get("leaf_characteristics"):
+                            st.caption(text["leaf"])
+                            st.write(details["leaf_characteristics"])
+                        if details.get("cultivation"):
+                            st.caption(text["cultivation"])
+                            st.write(details["cultivation"])
                         traditional_use = details.get("medicinal_use")
                         if traditional_use:
-                            st.caption("Traditional / informational use")
+                            st.caption(text["traditional"])
                             st.write(traditional_use)
                         safety = details.get("toxicity_or_safety_note")
                         if safety:
-                            st.warning(safety)
-                    st.caption("Educational information only. This result is not definitive botanical identification or medical advice.")
+                            st.warning(f"{text['precautions']}: {safety}")
+                        for source in details.get("sources", []):
+                            if source.get("url"):
+                                st.markdown(
+                                    f"[Source: {source.get('name', 'Reference')}]({source['url']})"
+                                )
+                    st.caption(text["educational"])
 
-                st.caption("Top model scores")
+                st.caption(text["top_scores"])
                 for item in result["predictions"][1:]:
                     st.write(f"{item['class_name'].replace('_', ' ')} · {item['score'] * 100:.2f}%")
             with right:
-                st.image(original, caption="Captured Image", width="stretch")
+                st.image(original, caption="Captured Image", use_container_width=True)
 
     st.markdown("<div style='height: 1rem'></div>", unsafe_allow_html=True)
 
 
 def render_plant_information(plant_db):
-    st.title("🌱 Plant Information")
-    st.write(
-        "Browse the plant information currently available in the PlantID "
-        "database. Information is educational and should not be treated "
-        "as medical advice."
-    )
+    text = PLANT_TEXT[current_language()]
+    st.title(text["guide_title"])
+    st.write(text["guide_intro"])
 
     # Display in the frozen model class order, including classes whose
     # botanical details have not yet been added to the database.
     class_names = load_class_names(str(CLASS_NAMES_PATH))
-    labels = [name.replace("_", " ") for name in class_names]
-    selected_label = st.selectbox("Select a plant class", labels)
+    labels = [
+        localized_plant_details(name, plant_db)[0].get("common_name", name.replace("_", " "))
+        for name in class_names
+    ]
+    select_prompt = "ಸಸ್ಯ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ" if current_language() == "kn" else "Select a plant class"
+    selected_label = st.selectbox(select_prompt, labels, key="plant_guide_class")
     selected_class = class_names[labels.index(selected_label)]
     show_plant_details(selected_class, plant_db)
 
@@ -599,7 +704,7 @@ def render_model_performance():
 
 def main():
     inject_app_styles()
-    brand_col, nav_col = st.columns([1, 2], vertical_alignment="center")
+    brand_col, nav_col, language_col = st.columns([1, 2, 0.8], vertical_alignment="center")
     with brand_col:
         st.markdown('<div class="plantid-brand">🌿 PLANTID</div>', unsafe_allow_html=True)
     with nav_col:
@@ -609,6 +714,13 @@ def main():
             horizontal=True,
             label_visibility="collapsed",
             key="plantid_navigation",
+        )
+    with language_col:
+        st.selectbox(
+            "Language / ಭಾಷೆ",
+            ["en", "kn"],
+            format_func=lambda value: "English" if value == "en" else "ಕನ್ನಡ",
+            key="plantid_language",
         )
 
     # Load data at startup; model checkpoints are loaded only when selected.
